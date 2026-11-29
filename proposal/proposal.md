@@ -62,7 +62,9 @@ Date: 〈YYYY-MM-DD〉
 >   indentation are the template's, not yours. If your document's §1.1 looks
 >   different from the template's §1.1, fix yours.
 > - **Length: the Final Project Proposal Paper (due Sun Dec 20) must exceed
->   50 pages** under exactly this formatting — font, spacing and margins are
+>   50 pages in all, with more than 45 of them in §0–§4** (§5–§8 can be
+>   written in 5–6 pages; the Appendix is not counted), under exactly this
+>   formatting — font, spacing and margins are
 >   fixed above precisely so page count means the same thing for every team.
 >   The Preview paper (due Sun Nov 29) is the same document part-way; it has
 >   no minimum, but it is graded on the same formatting.

@@ -174,7 +174,8 @@ margins** on all sides — the template's **cover page used unchanged** (fill
 its fields, keep its layout) — and the template's **section format, numbering
 and indentation followed exactly** (its styles set all of this; paste with
 *Keep Text Only* so they apply, and verify after a pandoc conversion). **The Final
-Project Proposal Paper (due Sun Dec 20) must exceed 50 pages** under this
+Project Proposal Paper (due Sun Dec 20) must exceed 50 pages in all, with more
+than 45 of them in §0–§4** (§5–§8 can be written in 5–6 pages) under this
 formatting; the fixed font/spacing/margins are what make that page count mean
 the same thing for every team. Full details sit at the top of
 `proposal/proposal.md`.
