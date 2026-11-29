@@ -139,7 +139,7 @@ For the November indoor trial, we placed four Seeed Studio XIAO ESP32-S3 receive
 
 Two MacBooks each recorded data from two receivers through a USB hub. Each MacBook saved the raw readings locally so we could reanalyze the trial afterward. It also sent a summary over an Ethernet switch to a third MacBook, which displayed one live graph per receiver. The switch connected the three computers. The router provided the wireless link to the receivers and was separate from that wired network.
 
-We built the receiver firmware in C with ESP-IDF 6.0.3 using Espressif’s ESP-CSI router example. We first tested a single receiver on Windows 11 before running the four-receiver setup on macOS. On the recording laptops, Python and pyserial read the USB data. For offline analysis, we used NumPy to calculate how much the signal amplitude varied and Matplotlib to plot those changes over time. The November graphs used these calculations directly; machine learning remains a later stage of the project. [task:#86](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/86)
+We built the receiver firmware in C with ESP-IDF 6.0.3 using Espressif's ESP-CSI router example. We first tested a single receiver on Windows 11 before running the four-receiver setup on macOS. On the recording laptops, Python and pyserial read the USB data. For offline analysis, we used NumPy to calculate how much the signal amplitude varied and Matplotlib to plot those changes over time. The November graphs used these calculations directly; machine learning remains a later stage of the project. [task:#86](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/86)
 
 #### Testing environment
 
@@ -153,45 +153,47 @@ Because CSI reflects every path the signal takes from transmitter to receiver, a
 
 Antenna height, orientation, and spacing all affect signal strength, as do the distance between transmitter and receivers and whether the path between them is line-of-sight. For that reason, the equipment arrangement is recorded with every session and held constant within any set of trials that will be compared. Because two separate computers record the receivers, their clocks need to be aligned before recordings from different receivers can be combined. Outdoor sessions add wind, temperature changes, and nearby moving vehicles or vegetation as further sources of variation, and these will be noted with each recording. To control for these effects, the team plans to begin each session with a recording of the empty area as its baseline, and to store the condition label, session identifier, equipment arrangement, and channel alongside every timestamped recording. [task:#99](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/99)
 
-**Design diagrams:** This section includes the Wi-Fi CSI sensing data-flow diagrams. The team must also supply a high-level architecture diagram and a system/context diagram, along with other appropriate design views, and keep authoritative copies in `docs/design/`.
+### 4.2 How data moves through the system
 
-### 4.2 Wi-Fi CSI Sensing — Data Flow Design
+The Titan Security prototype is a pipeline. A signal enters at one end, is turned into stored and checked measurements in the middle, and leaves as datasets and quality reports that the drone-detection stage can consume. This section walks through that pipeline in order, from the first radio transmission to the last validated file, and explains why each stage is separate from the others.
 
-The proposed Wi-Fi sensing system will collect wireless channel measurements and prepare them for later drone-detection analysis. The data-flow design supports Objective 1.1 (CSI acquisition, issue #8) and Objective 1.2 (timestamped recording and data quality, issue #13).
+**The signal source and the environment.** Everything starts with a GL.iNet GL-MT3000 router acting as the transmitter. It stays at a fixed position and provides the Wi-Fi link that the receivers listen to. The signal travels through the test area, where walls, furniture, people, and any object in the space reflect it along multiple paths. When something in the area moves, those paths change, and so does the signal that arrives at each receiver. This is the effect the project measures. It also means the environment is an input to the system, not just a backdrop. Interference from other 2.4 GHz devices and the movement of people both enter the data, and the system must be built to tolerate them and record them.
 
-Figure 1 illustrates the external components involved in the sensing process. The GL.iNet Wi-Fi transmitter sends signals through the experimental environment, where moving objects and interference may affect the wireless channel. A compatible receiver and sensing system will collect measurements and provide recordings and quality reports to the experiment operator. The planned drone detection pipeline will later consume validated CSI data.
+**Capturing the measurements.** Four Seeed Studio XIAO ESP32-S3 boards, each with an external antenna on a tripod, serve as receivers. Each board pings the router and records channel state information (CSI) from the frames it receives. CSI describes how the signal arrived at the receiver across different frequencies, which is more detailed than a single signal-strength number. The firmware is written in C with ESP-IDF, based on Espressif's ESP-CSI router example. Each board streams its readings over USB to a recording computer.
 
-![Level 0 CSI data flow showing the transmitter, test environment, sensing system, experiment operator, and future drone detection pipeline](../docs/design/diagrams/csi-dfd-level0.png)
+**Recording and tagging.** Two MacBooks each connect to two receivers through a USB hub. A Python program using pyserial reads the incoming readings and saves them locally in raw form. Keeping the raw data untouched is a deliberate choice: it lets the team reanalyze a trial later with different methods without repeating the experiment. Each reading receives a timestamp as it is recorded, and each recording is stored with its metadata: the condition label, session identifier, equipment arrangement, and Wi-Fi channel. Because two separate computers record different receivers, their clocks must be aligned before their data can be combined. This is a known weakness of the design, and the validation stage checks for it.
 
-**Figure 1 — Level 0 Wi-Fi CSI Data Flow Diagram.**
+**Live monitoring.** While recording, each MacBook also sends a summary of its data over an Ethernet switch to a third MacBook. That machine displays one live graph per receiver, so the operator can see during a trial whether each receiver is working. The wired network is separate from the router's wireless link, so monitoring traffic never competes with the signal being measured.
 
-Figure 2 expands the sensing system into three proposed processes: capturing CSI measurements, adding timestamps and experimental metadata, and validating recorded data. The design separates raw recordings, validated datasets, and quality reports to support reproducible experiments.
+**Validation.** After recording, the data passes through a quality check. The check looks for missing or malformed records and for inconsistent timestamps. Data that passes becomes a validated dataset. A quality report describes what was found, including any records that failed. Separating raw recordings, validated datasets, and reports means a problem found late can always be traced back to the original data.
+
+**Hand-off to detection.** The validated datasets are the only input the drone-detection stage receives. Detection itself is outside this subsection. Keeping a clear boundary here means the sensing platform can be tested and trusted before any classifier depends on it.
+
+**Current status.** The November indoor trial demonstrated the capture, recording, and live display stages. Those graphs used NumPy to calculate signal amplitude variation and Matplotlib to plot it over time. Automated validation and full timestamped recording across all four receivers are planned work under Objectives 1.1 and 1.2, not completed functionality.
+
+*Supporting issues: [#8](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/8), [#13](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/13), [#45](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/45), [#47](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/47), [#65](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/65).*
+
+The figures below summarize the same pipeline visually. They are a reference for readers who want to check the text against a diagram, and the text above is complete without them. Editable Mermaid sources and detailed descriptions are kept in [CSI Data Flow Design](../docs/design/csi-data-flow.md), tracked under [issue #47](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/47).
+
+![Level 0 CSI data flow showing the transmitter, test environment, sensing system, experiment operator, and drone detection pipeline](../docs/design/diagrams/csi-dfd-level0.png)
+
+**Figure 1. Level 0 Wi-Fi CSI data flow.** The sensing system as a single process, with its external inputs and outputs.
 
 ![Level 1 CSI data flow showing measurement capture, timestamping, raw storage, validation, and output datasets](../docs/design/diagrams/csi-dfd-level1.png)
 
-**Figure 2 — Level 1 Wi-Fi CSI Data Flow Diagram.**
+**Figure 2. Level 1 Wi-Fi CSI data flow.** The sensing system split into capture, timestamping, raw storage, and validation.
 
-Both diagrams describe the planned design rather than completed functionality. Full CSI capture and automated validation have not yet been demonstrated, and the final compatible receiver and acquisition method remain to be confirmed.
+![High-level architecture of the Titan Security system](../docs/design/diagrams/high-level-architecture.png)
 
-The editable Mermaid diagrams, detailed descriptions, and data-flow documentation are maintained in [CSI Data Flow Design](../docs/design/csi-data-flow.md), tracked under [issue #47](https://github.com/sopper75/CPSC490-G19-TitanSecurity/issues/47).
+**Figure 3. High-level architecture.** The transmitter, receivers, recording computers, and downstream detection and evaluation components.
 
-![High-Level Architecture Diagram](../docs/design/diagrams/high-level-architecture.png)
+![System context diagram showing the system boundary and external components](../docs/design/diagrams/system-context.png)
 
-**Figure 3 - High-level Architecture Diagram.**
+**Figure 4. System context.** The system boundary, with the transmitter, receivers, recording computers, and operator.
 
-Figure 3 provides an overview of the overall Titan Security system and illustrates how its major components work together. The architecture shows how Wi-Fi signals are transmitted through the test environment and collected by multiple ESP32-S3 receivers. The collected CSI measurements are transferred to recording computers, where the data can be stored, processed, and analyzed. The diagram also illustrates how the sensing platform supports the planned drone-detection and evaluation components. This architecture provides a general view of how the individual hardware and software components contribute to the project's overall goal of investigating Wi-Fi-based drone detection.
+![Sequence diagram of the data collection process](../docs/design/diagrams/sequence-diagram.png)
 
-![System Context](../docs/design/diagrams/system-context.png)
-
-**Figure 4 - System Context Diagram.**
-
-Figure 4 illustrates Titan Security within its surrounding environment and identifies the external components that interact with the system. These include the Wi-Fi transmitter, ESP32-S3 receiver boards, recording computers, and experiment operator. The diagram establishes the system boundary and provides a clearer understanding of which components belong to Titan Security and which provide external input or interaction. The operator is responsible for arranging the equipment, starting and monitoring data collection, and managing the recordings used during testing. The external Wi-Fi equipment provides the signals needed for CSI measurements, while the surrounding test environment can introduce reflections, movement, and interference that affect the collected data. This context helps define the system's operating environment and the equipment required to conduct controlled experiments.
-
-![Sequence Diagram](../docs/design/diagrams/sequence-diagram.png)
-
-**Figure 5 - Sequence Diagram.**
-
-Figure 5 illustrates the sequence of interactions between the different components of the Titan Security system during the data collection process. It shows how the components communicate and how information moves through the system over time. The process begins with the Wi-Fi transmitter sending signals through the test environment. The ESP32-S3 receivers collect CSI measurements from the incoming Wi-Fi frames and transfer the recorded information to the connected computers. The recording computers then store the measurements so they can be reviewed and processed for further analysis. This sequence helps explain the order in which the system components operate and how CSI measurements move from initial collection to later processing and evaluation.
+**Figure 5. Data collection sequence.** The order of interactions from transmission to stored recordings.
 
 ### 4.3 Specification and design documents
 
