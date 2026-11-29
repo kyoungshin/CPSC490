@@ -55,7 +55,7 @@ You submit the Preview (Sun Nov 29) and the Final (Sun Dec 20) as Word files mad
 | G06–G10 | Nov 17 – Dec 7 | **Mon Dec 7** | Tue Dec 8 |
 | G16–G20 | Nov 19 – Dec 9 | **Wed Dec 9** | Thu Dec 10 |
 
-- **Sun Nov 29: Preview Project Proposal Paper.** Every section drafted, §0–§4 complete.
+- **Sun Nov 29: Preview Project Proposal Paper.** Every section drafted, §0–§4 complete. The page counts below are the bar for the Final (Dec 20), not for the Preview.
 - **The day before your presentation: Sprint 4 ends.** Sprint 4 is one week longer for every group because of Thanksgiving week (updated Nov 19).
 - **Your presentation: the prototype demo.** You demo the finished prototype there, and every member speaks.
 - **Sun Dec 20: Final Project Proposal Paper.** §5–§8 complete, more than 50 pages without the Appendix (more than 45 of them in §0–§4; §5–§8 can be written in 5–6 pages), Preview feedback addressed. No late submissions.
@@ -65,7 +65,7 @@ The full calendar is on the [sprint schedule](https://github.com/kyoungshin/CPSC
 ## The three rules of thumb, at the Sprint 4 bar
 
 1. **Every PR references its issue, and every issue is linked from `proposal/proposal.md`.** Each PR says `Closes #N`. Epics and stories are cited in §2; every feature, task and sub-task is cited in §4 as a typed reference such as `[feature:#23]`. Every user story is broken down on the board into sub-issues: story → feature (or enhancement or bug) → task → sub-task. **Story points go on the user story only, once**; don't point its features or tasks. Every child issue has one assignee and the Sprint milestone, and moves across the board as you work. If your group uses `main` and `develop`, keep the two streams apart: develop on `develop` during the sprint, and release from `develop` to `main` at the end of the sprint. Steps: [git-workflow.md](https://github.com/kyoungshin/CPSC490/blob/main/docs/git-workflow.md); worked example: [#1 → #3 → #6 → #5 → #7](https://github.com/kyoungshin/CPSC490/issues/1).
-2. **The proposal is the whole paper, §0–§8, and it stands on its own.** The final paper runs more than 50 pages in Times New Roman 11 pt, 1.5 spacing. **Every group needs more than 45 pages in §0–§4; the rest, §5–§8, can be written in 5–6 pages** (added Nov 27). The Appendix doesn't count toward that, and issue links move into the Appendix when `proposal.md` is converted to Word, so a table of issue links adds no pages. Write full paragraphs that explain the work and end each one with its issue references. No template text or 〈placeholder〉 may remain.
+2. **The proposal is the whole paper, §0–§8, and it stands on its own.** The final paper runs more than 50 pages in Times New Roman 11 pt, 1.5 spacing. **At the Final (Dec 20), every group needs more than 45 pages in §0–§4; the rest, §5–§8, can be written in 5–6 pages** (added Nov 27; it applies at the Final only, not at the Preview). The Appendix doesn't count toward that, and issue links move into the Appendix when `proposal.md` is converted to Word, so a table of issue links adds no pages. Write full paragraphs that explain the work and end each one with its issue references. No template text or 〈placeholder〉 may remain.
    - §0 Abstract, §1 Introduction, §1.1 Related Work (a pros-and-cons table across existing work, then prose on what you do differently), §1.2 Problem Statements, §2 Goals and Objectives, §3 Proposed Approaches.
    - **§4, the largest section, where most of your pages come from:**
      - Environment and resources, with the reason for each choice.
@@ -87,7 +87,7 @@ As before, it only counts once it's **merged into `develop` or `main`**. Work le
 
 ## Class at a glance
 
-✅ done · ⚠️ partial · ❌ not there yet. **Pages so far** is a rough estimate (words ÷ 500, the Appendix left out); tables and figures add a little more. Every group needs more than 45 pages in §0–§4, and §5–§8 can be written in 5–6 pages. The §0–§4 column carries a ✅ once it passes 45.
+✅ done · ⚠️ partial · ❌ not there yet. **Pages so far** is a rough estimate (words ÷ 500, the Appendix left out); tables and figures add a little more. At the Final (Dec 20), every group needs more than 45 pages in §0–§4, and §5–§8 can be written in 5–6 pages. The §0–§4 column carries a ✅ once it passes 45.
 
 | Group | Sprint 4 ends | 1. PRs ↔ issues ↔ proposal | 2. Paper §0–§8 | §0–§4 pages so far (target 45+) | §5–§8 pages so far (5–6) | 3. Prototype complete | 4. Word export | Ready to present |
 |---|---|---|---|---|---|---|---|---|
@@ -144,7 +144,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Pipeline that rebuilds Hyperliquid order books from SNX-4 data, validates them, and backtests strategies behind a gate.* · **Sprint 4: Nov 10 – 30** · presentation Tue Dec 1 · [repository](https://github.com/LeDuy23/CPSC490-G01-BGAF)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 32, about 14 to go) and 5–6 pages for §5–§8 (now ≈ 12); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 32, about 14 to go) and 5–6 pages for §5–§8 (now ≈ 12); and a fully functional prototype with a test per acceptance criterion.
 
 **From my Nov 27 email:** Every section is complete and drafted. Please trim the paper down by many pages, by consolidating and de-duplicating, to something like 50 pages.
 
@@ -181,7 +181,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *ESP32 nodes capture Wi-Fi and Bluetooth metadata, stored and shown on a dashboard to identify recording devices.* · **Sprint 4: Nov 10 – 30** · presentation Tue Dec 1 · [repository](https://github.com/eliThomass/CPSC490-G02-Linux-Larpers)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 14, about 32 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 14, about 32 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write §4 Implementation details; it is the one §4 subsection still absent, and §5 depends on it.
 
@@ -220,7 +220,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Transcribe a handwritten equation, generate code and a training dataset, and train a model in a notebook.* · **Sprint 4: Nov 10 – 30** · presentation Tue Dec 1 · [repository](https://github.com/eccortes4/CPSC490-G03-California)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Replace the template text in §5, §6 and §7 for the Preview (Sun Nov 29); merge #95 once the §5 draft has no 〈…〉 text.
 
@@ -257,7 +257,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Compute profit and loss per Polymarket wallet from SonarX Polygon data, rank traders, and show them on a dashboard.* · **Sprint 4: Nov 10 – 30** · presentation Tue Dec 1 · [repository](https://github.com/Bryancostco/CPSC490-G04-EpicEngineers)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 41, about 5 to go) and 5–6 pages for §5–§8 (now ≈ 3); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 41, about 5 to go) and 5–6 pages for §5–§8 (now ≈ 3); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Delete the template quote blocks in §5-§7 and refresh §5 and §7, then merge develop into main on Mon Nov 30.
 
@@ -294,7 +294,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Detect whale calls with an AI model and locate them from hydrophone recordings.* · **Sprint 4: Nov 10 – 30** · presentation Tue Dec 1 · [repository](https://github.com/M-Kwatcher/CPSC490-G05-Fighting-Mongooses)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 15, about 31 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 15, about 31 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write §3 and §4 Environment in prose and strip every 〈…〉 and template block from the proposal for the Preview (Sun Nov 29).
 
@@ -331,7 +331,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Turns a student's notes into practice questions and tracks per-concept mastery and forgetting to target weak spots.* · **Sprint 4: Nov 17 – Dec 7** · presentation Tue Dec 8 · [repository](https://github.com/Joshbolus/CPSC490-G06-GapWise)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 7, about 39 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 7, about 39 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write the §4 specs summary (#87) and implementation section on develop today: the Preview (Sun Nov 29) needs §0-§4 complete.
 
@@ -369,7 +369,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Extracts material data from vendor certificates and test reports, stores it after human review, and supports analysis.* · **Sprint 4: Nov 17 – Dec 7** · presentation Tue Dec 8 · [repository](https://github.com/CPSC490-Team-Proj/CPSC490-G07-MightyMorphin)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 21, about 25 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 21, about 25 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write §6 as a CPSC 491 plan with hours per objective and merge PR #194 for §5: both are still template text and the Preview is today.
 
@@ -408,7 +408,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Normalizes public Orange County crime-call data into SQLite and shows it on a filterable Leaflet map with area summaries.* · **Sprint 4: Nov 17 – Dec 7** · presentation Tue Dec 8 · [repository](https://github.com/miketruong91/CPSC490-G08-Crime-Busters)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 14, about 32 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 14, about 32 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write §6 as a CPSC 491 plan with hours per objective and rewrite §7 as a verified disclosure: the Preview is today.
 
@@ -447,7 +447,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *A web app that records vehicle service history and recommends next service by mileage rules.* · **Sprint 4: Nov 17 – Dec 7** · presentation Tue Dec 8 · [repository](https://github.com/TylerWard741/CPSC490-G09-SigmaSquad)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Merge PR #132 so §5 and §6 land on develop for the Preview today, then merge release PR #110 so main shows the prototype.
 
@@ -482,7 +482,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Graph and anomaly-detection pipeline that flags wash trading in stablecoin transfers, with an investigation dashboard.* · **Sprint 4: Nov 17 – Dec 7** · presentation Tue Dec 8 · [repository](https://github.com/Alexander-Sanchez2/CPSC490-G10-Team_Jiddak)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 22, about 24 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 22, about 24 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Replace the 〈…〉 front matter and write §5-§7 in proposal.md, then build the first dashboard story (#28) so Goal 3 exists for the demo.
 
@@ -519,7 +519,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Phone app records a marathon runner's GPS to Firebase; spectators follow on a web page; pace and finish-time prediction.* · **Sprint 4: Nov 12 – Dec 2** · presentation Thu Dec 3 · [repository](https://github.com/markachavez2003-lab/CPSC490-G11-5Guys)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 20, about 26 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 20, about 26 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Merge PR #106 so §5 and §6 stop being template text on `main`, then build the spectator view (#69); the demo and three stories wait on it.
 
@@ -554,7 +554,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Python app that finds signal peaks in 6G captures, classifies waveform and modulation, and explains the decision.* · **Sprint 4: Nov 12 – Dec 2** · presentation Thu Dec 3 · [repository](https://github.com/CharlesSinde/CPSC490-G12-ACJMM)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 18, about 28 to go) and 5–6 pages for §5–§8 (now ≈ 4); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 18, about 28 to go) and 5–6 pages for §5–§8 (now ≈ 4); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Merge the waveform family gate (#181) and CLI integration (#180), because the demo needs one working end-to-end path; then add hours to §6.
 
@@ -591,7 +591,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Windows desktop app (Python core, JavaScript UI) for assignments, suggested deadlines, progress and reminders.* · **Sprint 4: Nov 12 – Dec 2** · presentation Thu Dec 3 · [repository](https://github.com/ktnwin/CPSC490-G13-BYKX)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 7, about 39 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 7, about 39 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Merge the five open feature PRs, then rewrite `prototype/README.md` and rename the test file so CI exercises the app.
 
@@ -628,7 +628,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Offline PySide6 desktop sandbox where beginners investigate and contain simulated malware, with AI-generated scenarios.* · **Sprint 4: Nov 12 – Dec 2** · presentation Thu Dec 3 · [repository](https://github.com/jvillacorte/CPSC490-G14-Cyber-Squad)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Merge PRs #179-#181 and write §5 and §7 in `proposal/proposal.md` for the Sun Nov 29 Preview, since both are still template text.
 
@@ -667,7 +667,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *C++ OpenGL 3.3 entity-component-system engine plus a game demo to measure performance on old hardware.* · **Sprint 4: Nov 12 – Dec 2** · presentation Thu Dec 3 · [repository](https://github.com/Isaiah714/CPSC490-G15-HIBBI-01)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 5, about 41 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 5, about 41 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Build a first playable slice of the game demo (enemies, #26) in `prototype/game/`, since the demo and four stories have no code yet.
 
@@ -704,7 +704,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Monitors cross-chain bridge vaults, learns normal outflow, and alerts on drains with measured false alarms.* · **Sprint 4: Nov 19 – Dec 9** · presentation Thu Dec 10 · [repository](https://github.com/garybs16/CPSC490-G16-Neuroprosthetic)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 28, about 18 to go) and 5–6 pages for §5–§8 (now ≈ 4); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 28, about 18 to go) and 5–6 pages for §5–§8 (now ≈ 4); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Find out why the Repository harness failed at Run gates on `main` (d7d3473), then run the false-alarm count on the SonarX Jul-Oct window (#123).
 
@@ -736,7 +736,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *A game-like map of genres, artists and songs where swipes steer personalized music discovery.* · **Sprint 4: Nov 19 – Dec 9** · presentation Thu Dec 10 · [repository](https://github.com/vibhorbh/CPSC490-G17-SonicScape)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 15, about 31 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 15, about 31 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Replace the template text in §5 to §8 of `proposal/proposal.md` with real content, starting with §6 hours per objective for CPSC 491, for the Preview (Sun Nov 29).
 
@@ -773,7 +773,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *A Unity 2D action roguelite where builds develop through weapons, attributes and branching three-Act runs.* · **Sprint 4: Nov 19 – Dec 9** · presentation Thu Dec 10 · [repository](https://github.com/austin2578/CPSC490-G18-ProStrats)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 11, about 35 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 11, about 35 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write §6 and §8 of `proposal/proposal.md` on develop (hours per objective, cited sources), so the Preview (Sun Nov 29) has every section drafted.
 
@@ -812,7 +812,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Detect small drones and estimate position and movement from Wi-Fi CSI, compared against conventional radar.* · **Sprint 4: Nov 19 – Dec 9** · presentation Thu Dec 10 · [repository](https://github.com/sopper75/CPSC490-G19-TitanSecurity)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 8, about 38 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 8, about 38 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Merge PR #104, then write §5, §6 and §7 in `proposal/proposal.md` on develop, replacing every 〈…〉 block, for the Preview (Sun Nov 29).
 
@@ -851,7 +851,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 *Unreal Engine 5 first-person horror maze game with adaptive monsters, encounter director and responsive atmosphere.* · **Sprint 4: Nov 19 – Dec 9** · presentation Thu Dec 10 · [repository](https://github.com/muntay89/CPSC490-G20-Solos)
 
-**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix: more than 45 pages in §0–§4 (now ≈ 12, about 34 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
+**Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 12, about 34 to go) and 5–6 pages for §5–§8 (now ≈ 0); and a fully functional prototype with a test per acceptance criterion.
 
 **Start here:** Write §6 of `proposal/proposal.md` (hours per objective for CPSC 491), then §5, §7 and §8, replacing the template text, for the Preview (Sun Nov 29).
 
