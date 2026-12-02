@@ -706,11 +706,19 @@ teams from weak ones — only how deeply they used them did.
 
 ## 9. AI usage
 
-AI tools (Claude, Copilot, ChatGPT, …) are **encouraged** for drafting,
-reviewing, and organizing — and their use must be disclosed in the
-proposal's **AI Usage** section (what tools, for what, and how you verified
-the output). AI-assisted work is your work; unverified AI output submitted
-as fact is not.
+AI tools (Claude, Copilot, ChatGPT, …) are **encouraged** for diagrams,
+code, tests, the presentation and Git workflow work (issues, pull request
+descriptions), and for feedback and grammar checking on your writing.
+
+They may **not write the text of your proposal**, even when you disclose it.
+CPSC 490 is a certified writing course: every paragraph of the paper must be
+your own words. Text drafted by AI loses points on the Preview and the Final
+paper, and undisclosed AI use is academic dishonesty (see the syllabus).
+
+Every use must be disclosed in the proposal's **AI Usage** section: which
+tools, for what tasks, about what fraction of each artifact, and how you
+verified the output. AI-assisted work is your work; unverified AI output
+submitted as fact is not.
 
 ---
 
