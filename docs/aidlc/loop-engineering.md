@@ -169,7 +169,7 @@ touched. Asking for a split is a reviewer's right, not a favor.
 Human accountability does not change because a model wrote the draft. In
 this course:
 
-- Disclose in the PR body (our template asks tool, what it drafted, what you
+- Disclose in the PR body (our template asks tool, what it produced, what you
   checked, what remains unverified).
 - Add a git trailer on AI-assisted commits:
   ```

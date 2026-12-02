@@ -334,12 +334,16 @@ the system actually get built next semester?"〉
 > diagramming), and approximately what fraction of each artifact was
 > AI-assisted.
 >
-> Reminder: the prose of this proposal must be your own writing. You remain
-> fully responsible for the correctness of all AI-assisted work, including
-> the prototype code.
+> Reminder: the prose of this proposal must be your own writing. AI may help
+> with diagrams, code, tests, the presentation and Git workflow work, and
+> with feedback or grammar checking, but it may not write the text of this
+> paper, even when you disclose it. Text drafted by AI loses points. You
+> remain fully responsible for the correctness of all AI-assisted work,
+> including the prototype code.
 
-〈Your disclosure. Naming the tool is not disclosure — name what it drafted,
-what fraction of each artifact was AI-assisted, and how you verified it.〉
+〈Your disclosure. Naming the tool is not disclosure — name what each tool
+was used for (code, tests, diagrams, feedback), what fraction of each
+artifact was AI-assisted, and how you verified it.〉
 
 ## 8. References
 

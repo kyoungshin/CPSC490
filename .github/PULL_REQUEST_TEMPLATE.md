@@ -12,7 +12,7 @@ Closes #<story>
 
 ## AI use
 - Tool(s) used: <!-- e.g. Claude, Copilot, ChatGPT, none -->
-- What it drafted: <!-- e.g. first draft of §2, the test file -->
+- What it produced: <!-- e.g. the test file, a diagram, a code change (never the proposal text) -->
 - What I checked myself: <!-- the facts/APIs/citations you verified, and how -->
 - Still unverified: <!-- anything you could not check, or "nothing" -->
 
