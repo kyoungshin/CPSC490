@@ -1,12 +1,12 @@
 # Group repository status: Sprint 4 readiness (the whole paper, §0–§8, and a fully functional prototype)
 
-## Word export check (Dec 1): fix these in `proposal.md`
+## Word export check (Dec 3): fix these in `proposal.md`
 
 You submitted the Preview (Sun Nov 29) and you submit the Final (Sun Dec 20) as Word files made from `proposal/proposal.md`. I converted every group's `proposal.md` (both `main` and `develop`) with pandoc and the course converter, using the command in [README §3](https://github.com/kyoungshin/CPSC490#3-the-proposal-proposalproposalmd). All 20 convert without errors. The table below lists what still comes out wrong in Word, on the branch with your fuller proposal.
 
-**Six groups still need the updated converter: G10, G13, G14, G18, G19 and G20. As of Dec 1, thirteen groups have it: G02, G03, G04, G05, G06, G07, G08, G09, G11, G12, G15, G16 and G17** (G01 runs its own edited copy). Since Nov 18, [`proposal/to-word.lua`](https://github.com/kyoungshin/CPSC490/blob/main/proposal/to-word.lua) scales every picture to fit the page: at most 6.5 in wide and 8.5 in tall, aspect ratio kept. With an older copy, a tall diagram runs off the bottom of the page. Copy it, and [`proposal/reference.docx`](https://github.com/kyoungshin/CPSC490/blob/main/proposal/reference.docx), into your `proposal/` folder, replacing your old copies. Then run the README command again.
+**Five groups still need the updated converter: G10, G13, G18, G19 and G20. As of Dec 3, fourteen groups have it: G02, G03, G04, G05, G06, G07, G08, G09, G11, G12, G14, G15, G16 and G17** (G01 runs its own edited copy). Since Nov 18, [`proposal/to-word.lua`](https://github.com/kyoungshin/CPSC490/blob/main/proposal/to-word.lua) scales every picture to fit the page: at most 6.5 in wide and 8.5 in tall, aspect ratio kept. With an older copy, a tall diagram runs off the bottom of the page. Copy it, and [`proposal/reference.docx`](https://github.com/kyoungshin/CPSC490/blob/main/proposal/reference.docx), into your `proposal/` folder, replacing your old copies. Then run the README command again.
 
-**〈placeholders〉:** the converter warns about any 〈…〉 left outside the guidance quotes, and Word prints it as typed. Sprint 4 finishes the whole paper, so none may remain: clear every one before the Final. Fifteen groups have none left as of Dec 1.
+**〈placeholders〉:** the converter warns about any 〈…〉 left outside the guidance quotes, and Word prints it as typed. Sprint 4 finishes the whole paper, so none may remain: clear every one before the Final. Fifteen groups have none left as of Dec 3.
 
 **Fix the paper in `proposal.md`, not in Word.** Don't fix the Word file by hand: change `proposal.md` and convert again. Only image adjustment is allowed in Word.
 
@@ -25,7 +25,7 @@ You submitted the Preview (Sun Nov 29) and you submit the Final (Sun Dec 20) as 
 | G11 | `main` | Current | 〈…〉 in §1 and §4. |
 | G12 | `develop` | Current | Clean. |
 | G13 | `develop` | Old copy: replace it | Clean. |
-| G14 | `develop` | Old copy: replace it | Clean. |
+| G14 | `develop` | Current | Clean. |
 | G15 | `develop` | Current | Clean. |
 | G16 | `develop` | Current | Clean. |
 | G17 | `main` | Current | 〈…〉 in §6–§8. |
@@ -38,7 +38,7 @@ You submitted the Preview (Sun Nov 29) and you submit the Final (Sun Dec 20) as 
 >
 > **The marks now measure against the Sprint 4 bar.** Rule 2 used to ask for §0–§4 and now asks for the whole paper; rule 3 used to ask for one working slice and now asks for the complete prototype. A mark can read lower than in the last edition with nothing in your repository having gone backwards.
 
-**CPSC 490 · Fall 2026 · swept Dec 1, 6:21 PM PST.** Earlier editions are kept in this file's git history.
+**CPSC 490 · Fall 2026 · swept Dec 3, 1:49 PM PST.** Earlier editions are kept in this file's git history.
 
 **Jump to your group:**
 
@@ -100,11 +100,11 @@ As before, it only counts once it's **merged into `develop` or `main`**. Work le
 | [G07](#g07) Mighty Morphins | Mon Dec 7 | ⚠️ | ⚠️ | ≈ 45 | ≈ 5 | ⚠️ | ✅ | ⚠️ |
 | [G08](#g08) Crime Busters | Mon Dec 7 | ⚠️ | ⚠️ | ≈ 14 | ≈ 3 | ⚠️ | ✅ | ⚠️ |
 | [G09](#g09) Sigma Squad | Mon Dec 7 | ⚠️ | ⚠️ | ≈ 24 | ≈ 2 | ⚠️ | ✅ | ⚠️ |
-| [G10](#g10) Team Jiddak | Mon Dec 7 | ⚠️ | ⚠️ | ≈ 19 | ≈ 2 | ⚠️ | ⚠️ | ⚠️ |
-| [G11](#g11) 5 Guys | Wed Dec 2 | ⚠️ | ⚠️ | ≈ 22 | ≈ 2 | ⚠️ | ⚠️ | ❌ |
+| [G10](#g10) Team Jiddak | Mon Dec 7 | ⚠️ | ⚠️ | ≈ 19 | ≈ 2 | ✅ | ⚠️ | ⚠️ |
+| [G11](#g11) 5 Guys | Wed Dec 2 | ⚠️ | ⚠️ | ≈ 22 | ≈ 2 | ⚠️ | ⚠️ | ⚠️ |
 | [G12](#g12) ACJMM | Wed Dec 2 | ⚠️ | ⚠️ | ≈ 27 | ≈ 4 | ⚠️ | ✅ | ⚠️ |
 | [G13](#g13) BYKX | Wed Dec 2 | ⚠️ | ⚠️ | ≈ 8 | ≈ 1 | ⚠️ | ⚠️ | ❌ |
-| [G14](#g14) G14 | Wed Dec 2 | ⚠️ | ✅ | ≈ 13 | ≈ 2 | ⚠️ | ⚠️ | ❌ |
+| [G14](#g14) G14 | Wed Dec 2 | ⚠️ | ✅ | ≈ 13 | ≈ 2 | ⚠️ | ✅ | ❌ |
 | [G15](#g15) HIBBI-01 | Wed Dec 2 | ⚠️ | ⚠️ | ≈ 17 | ≈ 0 | ⚠️ | ✅ | ❌ |
 | [G16](#g16) G16 | Wed Dec 9 | ⚠️ | ✅ | ≈ 33 | ≈ 7 | ⚠️ | ✅ | ⚠️ |
 | [G17](#g17) G17 | Wed Dec 9 | ⚠️ | ⚠️ | ≈ 24 | ≈ 2 | ⚠️ | ⚠️ | ❌ |
@@ -114,25 +114,25 @@ As before, it only counts once it's **merged into `develop` or `main`**. Work le
 
 - **Rule 1 met:** 2 of 20 (G01, G04).
 - **Epic or story links outside §2:** 8 of 20 (G05 5, G06 6, G08 4, G09 75, G10 3, G11 2, G18 15, G19 7). Epics and stories are cited in §2 only. Each card lists them.
-- **Issues under no story that carry no `sp:`:** 15 of 20 (G02 12, G03 15, G04 1, G05 16, G06 3, G07 11, G08 14, G10 3, G12 9, G13 35, G14 7, G15 6, G17 3, G18 5, G19 6). An issue can stand without a story, but then it carries its own points. Each card lists them.
-- **Issues under no epic that `proposal.md` doesn't link anywhere:** 13 of 20 (G03 15, G04 1, G05 7, G07 1, G08 1, G09 1, G11 7, G12 3, G13 7, G14 1, G15 2, G18 10, G19 3). Each card lists them.
+- **Issues under no story that carry no `sp:`:** 15 of 20 (G02 12, G03 15, G04 1, G05 16, G06 3, G07 11, G08 14, G10 3, G12 9, G13 35, G14 8, G15 6, G17 3, G18 5, G19 6). An issue can stand without a story, but then it carries its own points. Each card lists them.
+- **Issues under no epic that `proposal.md` doesn't link anywhere:** 14 of 20 (G03 15, G04 1, G05 7, G07 1, G08 2, G09 1, G11 7, G12 3, G13 7, G14 1, G15 2, G16 1, G18 10, G19 3). Each card lists them.
 - **Whole paper §0–§8 complete:** 3 of 20 (G01, G14, G16).
 - **Past 45 pages in §0–§4:** 1 of 20 (G20).
 - **Template text 〈…〉 still in the paper:** 5 of 20 (G03, G10, G11, G17, G19).
-- **Prototype complete, working and tested:** 0 of 20 (none).
+- **Prototype complete, working and tested:** 1 of 20 (G10).
 - **Ready to present both today:** 0 of 20 (none).
 
 **What changed since the last edition:**
 
-- **All 20 repositories changed since Nov 29**, the Preview weekend. Every card below was re-read against today's `main` and `develop`.
-- **Where each cohort stands today (Tue Dec 1):** G01–G05 finished Sprint 4 on Mon Nov 30 and presented on Dec 1, so their to-do lists are now for the Final paper (Sun Dec 20) and for leaving the prototype working in the repository. G11–G15 present Thu Dec 3, G06–G10 Tue Dec 8, G16–G20 Thu Dec 10: their lists put the demo first.
-- **Overall marks that moved: three.** G14, rule 2 from ⚠️ to ✅: §5, §6 and §7 are written and §3 now matches the prototype (PRs #179 and #181). G07, ready to present from ❌ to ⚠️: §5 and §6 are written, four §4 parts moved up, and CI on `main` is green again (PRs #194, #206, #235–#240). G12, ready to present from ❌ to ⚠️: the CLI integration and the family gate with its evaluation are merged with tests (PRs #180, #181 and #185).
-- **Paper sections that moved up:** G02 (§5 and §7 ✅, PRs #144 and #137), G03 (§5 ✅, PR #95), G05 (§3, §4 environment, specifications, design, implementation, planned activities and §7 ✅, PRs #85, #90, #93, #94, #103, #105 and #106), G06 (§1, §3 and six §4 parts ✅, PR #88), G08 (§1.1, §6 and §7 ✅, PRs #108 and #112), G09 (§3, §4 specifications, design and implementation, §5 and §6 ✅, PRs #130, #132 and #133), G11 (§4 environment, §5 and §6 ✅, PRs #106 and #108), G15 (§1.2 and four §4 parts ✅, §5–§7 started, PRs #102, #104, #106 and #111–#114), G17 (§1 and §5 ✅), G18 (§1.1, §5, §6 and §8 ✅, PRs #96 and #97), G19 (§1 and §4 design ✅, PRs #107–#122), G20 (§1, §1.1, §4 specifications, §5, §6 and §8 ✅, PRs #100–#102; §0–§4 grew from about 6,800 to about 24,900 words).
-- **One paper went the other way:** G18's PR #98 cut §0–§4 from about 5,300 to about 3,600 words, and §4 environment dropped from ✅ to ⚠️. Rebuild §4 before the Final.
-- **`develop` not released to `main`:** G02 (PR #133 open since Nov 13), G03, G04 and G05 ended Sprint 4 with the finished paper and prototype only on `develop`. The Nov 19 rule is a release from `develop` to `main` at the end of the sprint: do it now. Every other group that uses `develop`: release before your sprint ends.
-- **Open, not merged yet, so it does not count yet:** G02 (#133), G03 (#99: §6 and §7), G05 (#62 and #72), G09 (#110, #123, #124 and #128), G10 (#113), G13 (#155 and #161), G14 (#183), G16 (#148 and #149).
-- **CI:** G01 `main` is red again (the Nov 30 run failed before any step ran; re-run it). G07 `main` is green again. G16 `develop` is green; its `main` is still red from Nov 28. G14's latest `develop` run is waiting for approval and ran no job.
-- **Word export:** thirteen groups now have the current converter (eight on Nov 29); G02, G07, G08, G11, G15 and G17 added it. Fifteen groups have no 〈…〉 left. The table at the top of this page has today's result for every group.
+- **Eleven repositories changed since Dec 1** (G03, G07–G16); their cards were re-read against today's `main` and `develop`. Nine did not change (G01, G02, G04, G05, G06, G17–G20) and keep their Dec 1 cards.
+- **Where each cohort stands today (Thu Dec 3):** G01–G05 presented on Dec 1 and G11–G15 finished Sprint 4 on Wed Dec 2 and present this evening, so their to-do lists are for the Final paper (Sun Dec 20) and for leaving the prototype working in the repository. G06–G10 present Tue Dec 8 and G16–G20 Thu Dec 10: their lists put the demo first.
+- **Overall marks that moved: two.** G10, rule 3 from ⚠️ to ✅: the Goal 3 dashboard and six test files are merged on `develop` and CI there is green (PR #113), so all three goals now run with tests. G11, ready to present from ❌ to ⚠️: the spectator view with its test is merged, so a runner's position now reaches a spectator screen (PR #110).
+- **Merged since Dec 1:** G09 released `develop` to `main` (PR #110), so `main` now holds the paper and the prototype. G12 merged the Unknown result for tones and chirps (PR #191). G13 merged §3, the §1.1 table and the IPC bridge with a first UI test (PRs #161, #156 and #162). G14 merged the converter update and the scenario-controls specification (PRs #183 and #185). G15 merged the loop cycle system (PR #118). G16 merged PRs #148 and #149. G07 put the proposal header in the converter's cover format (PR #242).
+- **No paper section mark moved in this edition.** G13 reworded §0–§3, but the §1.1 comparison paragraphs still sit inside a comment and do not show in the paper.
+- **`develop` not released to `main`:** G02 (PR #133 open since Nov 13), G03, G04 and G05 ended Sprint 4 with the finished paper and prototype only on `develop`, and so did G12, G13, G14 and G15 on Dec 2. The Nov 19 rule is a release from `develop` to `main` at the end of the sprint: do it now. G11 has the opposite problem: every Sprint 4 PR went straight to `main` and `develop` still holds the old scaffold. G16 has its release open (PR #151).
+- **Open, not merged yet, so it does not count yet:** G02 (#133), G03 (#99: §6 and §7), G05 (#62 and #72), G08 (#114), G09 (#128 and #134), G11 (#111), G13 (#155), G14 (#186: process, log and network views), G16 (#151).
+- **CI:** G14's `develop` is green now (it had run no job on Dec 1). G09's `main` is green after the release. G10's `main` is still red at the Repository harness while its `develop` is green.
+- **Word export:** fourteen groups now have the current converter (thirteen on Dec 1); G14 added it. Fifteen groups have no 〈…〉 left. The table at the top of this page has today's result for every group.
 
 <a name="groups" id="groups"></a>
 
@@ -218,7 +218,7 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 10, about 36 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Replace the template text in §6 and §7 and merge PR #99; those are the last sections still unwritten.
+**Start here:** Replace the template text in §6 and §7 and merge PR #99; those are the last sections still unwritten, for the Final paper (Dec 20).
 
 | Rule | Status | What I found |
 |---|---|---|
@@ -234,16 +234,16 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Paper, what to write:** §0–§4 is about 5,500 words on develop, far from the 45-page Final bar (about 18,000 words); most of the growth belongs in §4; §4 Environment lists install steps only; add why Jupyter, Python, SQLite and Mathpix were chosen. §4 Planned activities is a 6-row table; write it as prose ending in refs; §4 has no Implementation section and no data model or decisions with rejected alternatives; the three specs get one paragraph each. Describe the built transcriber, trainer, database and notebooks; §5 is now a real paragraph (#95) naming the notebook and how to run it; §6 and §7 are still the unfilled template (PR #99 is open); §1.2 is a two-row table with a 〈…〉 placeholder; §8 lists 21 sources but has no in-text [n] cites.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): PR #99 (open, develop): drafts §6 and §7; remove template text, then merge; Branch develop: transcriber, training, database, notebooks, specs, §4 and §5; merge into main, which has none of it; Branch docs/proposal-section-6-7: 2 commits not in develop (PR #99).
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #99 (open, develop): drafts §6 and §7; remove template text, then merge; Branch develop: transcriber, training, database, notebooks, specs, §4 and §5; merge into main, which has none of it; Branch docs/proposal-section-6-7: 4 commits not in develop (PR #99).
 
 **To do in Sprint 4:**
 
-1. Finish §6 (CPSC 491 tasks, hours, assumptions) and §7 (tools, tasks, fractions, verification) in `proposal.md` and merge #99, for the Final (Sun Dec 20).
-2. Extend §4 Environment with the reason for each tool, and write Implementation and Planned activities in prose with typed refs; link #100, #94, #91, #84, #86, #87.
-3. Grow §0–§4 toward 45 pages: summarize the three specs and `docs/design/architecture.md` with scope, FRs, NFRs and criteria, expand §1 and §1.2, remove all 〈…〉 text.
-4. Delete the `login.py` template text at the end of `prototype/README.md`, add tests for dataset generate and display, and merge develop into main so the paper and code are on main.
-5. Create child issues for the eight stories without breakdown with one assignee and a Sprint milestone; type every issue.
-6. Cite [1]-[21] in the text so §8 matches what the paper cites.
+1. Finish §6 (CPSC 491 tasks, hours, assumptions) and §7 (tools, tasks, fractions, verification) in `proposal.md` and merge #99, for the Final paper (Dec 20).
+2. Extend §4 Environment with the reason for each tool, and write Implementation and Planned activities in prose with typed refs; link #100, #94, #91, #84, #86, #87, for the Final paper (Dec 20).
+3. Grow §0–§4 toward 45 pages: summarize the three specs and `docs/design/architecture.md` with scope, FRs, NFRs and criteria, expand §1 and §1.2, remove 〈…〉 text, for the Final paper (Dec 20).
+4. Delete the `login.py` template text at the end of `prototype/README.md`, add tests for dataset generate and display, and merge develop into main, for the Final paper (Dec 20).
+5. Create child issues for the eight stories without breakdown, each with one assignee and a Sprint milestone; type every issue, for the Final paper (Dec 20).
+6. Cite [1]-[21] in the text so §8 matches what the paper cites, for the Final paper (Dec 20).
 
 [↑ Back to all groups](#groups)
 
@@ -376,12 +376,12 @@ Each card covers the three rules and the Word export, using the best of `main` a
 | 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 16 of 16 stories have child issues; all stories have an assignee and a Sprint milestone. 36 open features (#151-#167, #212-#234) have no assignee; `sp:` sits on #214, #217 and #224 under pointed parents #210, #199 and #214 (double counting); Bugs and a feature are cited as tasks: `[task:#63]`, `[task:#103]`, `[task:#134]`-`[task:#136]`, `[task:#43]`; Tasks #53, #54 and #178 are not linked now that the planned-activities table is gone; Standalone #28, #63, #67, #137-#139, #147-#149, #177, #178 have no `sp:`; #214 and #215 have no milestone; Fifteen early tasks (#5, #6, #37, #51-#55, #63 and others) hang straight under epics #1, #4, #45. |
 | 2. Paper §0–§8 (`main`, ≈ 45 of 45+ pages in §0–§4, ≈ 5 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ✅ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. Link tables in place of prose: §4 Specification and design documents is a 15-row document table beside the goal summaries; the 100-row planned-activities table is gone (replaced by prose and feature paragraphs). |
 | 3. Prototype complete | ⚠️ partial | Five static screens on synthetic data plus a FastAPI/SQLite validation backend (checks, approval, audit); material detail view with source link; shared navigation and theme. Not built or not tested yet: Upload, OCR, Snowflake, S3, sign-in; search and analysis not connected to approved records; queue simulated; page 1 is a shell. CI: main 11/29 23:52 PST green; Prototype job ran Python install and pytest on team tests; Node tests skipped, so the JS tests are not in CI. Tests: `test_validation.py`, `test_material_detail.py`, `test_shared_navigation.py`, `test_source_references.py`; two node tests outside CI; course `test_login.py`. |
-| 4. Word export (`main`) | ✅ done | 315 issue citation(s) become small in-text tags; 155 issue(s) fill 5 table(s) in Appendix A. |
+| 4. Word export (`main`) | ✅ done | 316 issue citation(s) become small in-text tags; 156 issue(s) fill 5 table(s) in Appendix A. |
 | Ready to present | ⚠️ partial | Five screens and a real validation backend can be shown and the paper is drafted in full, but upload, extraction and storage are not built and template text remains. |
 
 **Issues under no story, without points:** 11: #28, #63, #67, #137, #138, #139, #147, #148, #149, #177, #178. An issue can exist without a story, but then it carries its own `sp:`. Give each of these its points.
 
-**Issues outside your epics, not linked yet:** 44 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 1 of them aren't linked anywhere yet: #178. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
+**Issues outside your epics, not linked yet:** 45 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 1 of them aren't linked anywhere yet: #178. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
 
 **Paper, what to write:** §6 and §7 still open with the template's quote block (timeline prompt, AI-policy reminder); delete both, because template text keeps a section from ok; §7 ends by asking each member to review and correct the disclosure before submission; do that review and delete the sentence; §4 Environment still lists "React/Vue" and "tool not chosen" while the prototype is plain HTML with FastAPI; update the table and reasons to the choices made; §4 figures are numbered 1-4, 6.5, 5.1-5.5, 6.2-6.4 out of order; renumber in sequence. Page 2 has 197 words and pages 1 and 4 have no implementation paragraph; §0-§4 is about 14,500 words; check the builder's page count against the 45-page Final bar and consolidate repeated passages rather than add length.
 
@@ -406,13 +406,13 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 14, about 32 to go) and 5–6 pages for §5–§8 (now ≈ 3); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Build the filter controls (#29-#31) and marker selection (#27) with tests: they are the open stories the demo on Tue Dec 8 needs.
+**Start here:** Merge the #29 filter branch and build filters #30-#31 and marker selection #27 with tests: they are the open stories the demo on Tue Dec 8 needs.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 8 of 8 stories have child tasks. Task #100 (Word conversion files) is not linked in the proposal; Standalone tasks #49, #62, #79, #80, #83, #89, #95, #97, #100 carry no `sp:`; Goal 1 text in §4 on develop cites `[epic:#3]`, `[story:#4]`, `[story:#5]` and `[story:#28]`; epics and stories belong in §2 only; Tasks #66, #68-#70 and #95 hang straight under epics #3 and #12; closed legacy #45-#47, #6, #7 have no Sprint milestone; #27 is open under past-due Sprint 3; Sprint 1 PRs #37, #39, #40 lack `Closes #N` (every later PR has one). |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 8 of 8 stories have child tasks. Tasks #100 and #113 (created Dec 2) are not linked in the proposal; Standalone tasks #49, #62, #79, #80, #83, #89, #95, #97, #100 carry no `sp:`; Goal 1 text in §4 on develop cites `[epic:#3]`, `[story:#4]`, `[story:#5]` and `[story:#28]`; epics and stories belong in §2 only; Tasks #66, #68-#70 and #95 hang straight under epics #3 and #12; closed legacy #45-#47, #6, #7 have no Sprint milestone; #27 is open under past-due Sprint 3; Sprint 1 PRs #37, #39, #40 lack `Closes #N` (every later PR has one). |
 | 2. Paper §0–§8 (`develop`, ≈ 14 of 45+ pages in §0–§4, ≈ 3 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ✅ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. Link tables in place of prose: none; §4 is prose with typed refs at the end of each part; §6 uses one hours table per goal, which is fine. |
-| 3. Prototype complete | ⚠️ partial | Flask and Leaflet map of 353 mapped records from three cities: city and type filters, grouped markers, popups, map-center radius with a frequency table and a category bar chart. Not built or not tested yet: Search and filter controls #29-#31, marker selection #27 and radius controls #33-#34 are still open; the chart browser test is not run by the CI Prototype job. CI: develop 11/29 20:05 PST green; Prototype job ran Install and test (Python) on team tests; Node steps skipped. main 11/17 19:49 PST green. Tests: Nine team pytest files (normalize, load_db, area_filter, crime_frequency, app routes, multi-city map, geocoding) plus `tests/chart_browser.js`. |
+| 3. Prototype complete | ⚠️ partial | Flask and Leaflet map of 353 mapped records from three cities: city and type filters, grouped markers, popups, map-center radius with a frequency table and a category bar chart. Not built or not tested yet: Filters #29-#31 (#29 on an unmerged branch), marker selection #27, radius controls #33-#34 open; chart browser test not in CI until PR #114 merges. CI: develop 11/29 20:05 PST green; Prototype job ran Install and test (Python) on team tests; Node steps skipped. main 11/17 19:49 PST green. Tests: Nine team pytest files (normalize, load_db, area_filter, crime_frequency, app routes, multi-city map, geocoding) plus `tests/chart_browser.js`. |
 | 4. Word export (`develop`) | ✅ done | 68 issue citation(s) become small in-text tags; 53 issue(s) fill 3 table(s) in Appendix A. |
 | Ready to present | ⚠️ partial | The Flask and Leaflet map with radius summaries and a chart runs from a fresh clone with tests, but filter and marker stories are open and the paper still holds template text. |
 
@@ -420,19 +420,19 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Issues under no story, without points:** 14: #100, #6, #7, #45, #46, #47, #49, #62, #79, #80, #83, #89, #95, #97. An issue can exist without a story, but then it carries its own `sp:`. Give each of these its points.
 
-**Issues outside your epics, not linked yet:** 17 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 1 of them aren't linked anywhere yet: #100. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
+**Issues outside your epics, not linked yet:** 18 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 2 of them aren't linked anywhere yet: #100, #113. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
 
 **Paper, what to write:** The front matter still holds the template quote block ("Delete the quote blocks and every 〈bracket〉 before submitting"); delete it before the Word conversion; §4 Goal 3 requirements are 229 words against 2,025 for Goal 1; add requirements, non-functional requirements, acceptance criteria and open questions for Goal 3; §6 is now a CPSC 491 plan with hours, but Goal 1 and Goal 3 hours are "provisional until confirmed" and Goal 2 is for one contributor; confirm with all owners; §7 reports about 100% ChatGPT-drafted proposal prose; the prose must be your own writing, so rewrite it in your own words and state the real fraction; §0-§4 is about 7,200 words, far from the Final bar (more than 45 pages in §0-§4); grow §1, §3, §4 Goal 3 and the design prose.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): develop is ahead of main (#94-#112); release to main is still pending; branches 83-update-prototype-readme and feature/word-to-lua (4 commits each) are not in develop; merge or delete; no open PRs.
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #114 (open, develop): Goal 2 sprint evidence and chart browser checks in the CI Prototype job; Branch feature/29-search-filter-controls (1 commit): search and filter controls, not in develop; develop is ahead of main (#94-#112); release to main is still pending; branches 83-update-prototype-readme, feature/word-to-lua (4 commits each), feature/113-goal2-sprint-review (2) are not in develop; merge or delete.
 
 **To do in Sprint 4:**
 
 1. Delete the template quote block at the top of `proposal/proposal.md` and rewrite §7 with the true AI share in your own wording, for the Final paper (Sun Dec 20).
 2. Bring §4 Goal 3 requirements (229 words) to Goal 1's depth, with acceptance criteria and open questions, and grow §0-§4 toward the Final bar, for the Final paper (Sun Dec 20).
 3. Confirm the §6 hours and dates for Goals 1 and 3 with their owners and state who builds what, for the Final paper (Sun Dec 20).
-4. Build search and filter controls (#29-#31) and marker selection (#27), each with a test per acceptance criterion, and add `tests/chart_browser.js` to CI, before your presentation (Tue Dec 8).
-5. Move `[epic:#3]`, `[story:#4]`, `[story:#5]`, `[story:#28]` out of §4, link #100, add `sp:` to the nine standalone tasks, and move #27 to Sprint 4.
+4. Merge `feature/29-search-filter-controls`, build filters #30-#31 and marker selection #27 with a test per criterion, and merge PR #114 (chart test in CI), before your presentation (Tue Dec 8).
+5. Move `[epic:#3]`, `[story:#4]`, `[story:#5]`, `[story:#28]` out of §4, link #100 and #113, add `sp:` to the nine standalone tasks, and move #27 to Sprint 4.
 6. Release `develop` to main by PR with `Closes #N` before Sprint 4 ends (Mon Dec 7); close #33, #34 if done; delete branches 83-update-prototype-readme and feature/word-to-lua.
 
 [↑ Back to all groups](#groups)
@@ -445,15 +445,15 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 24, about 22 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Merge release PR #110 and PR #128, then build the dashboard alerts (#117, #118): main must show the prototype, and alerts must exist for the Dec 8 demo.
+**Start here:** Merge PR #134 and PR #128, then build the mileage window (#118): alerts and the end-to-end suite must work for the Tue Dec 8 demo.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 10 of 10 stories have child issues (#37 has #117, #118; #38 has #119). 75 epic and story refs sit in §3 and §4 (new with PR #130); epics and stories belong in §2 only; `sp:` sits under pointed parents on #129, #122, #120, #115, #112, #111, #101 and #57 (double counting); #106 (closed) is not linked in the proposal; #122 is a bare link, not a typed ref; #59 hangs off epic #28, and #101, #112, #122 hang off task #49, not under a story; Release PR #110 is still open, so main is scaffold; PR #20 (old draft) has no Closes line. |
-| 2. Paper §0–§8 (`develop`, ≈ 24 of 45+ pages in §0–§4, ≈ 2 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ⚠️ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ⚠️ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. Link tables in place of prose: §4 Planned activities is a 54-row issue-link table under a template paragraph (CI gate G8); the document table in Specification and design documents is an index only. |
-| 3. Prototype complete | ⚠️ partial | Vehicle selection, service-record API and CRUD, manual entry and CSV import forms, dashboard with edit/delete, mileage entry, status-label recommendations for three service types. Not built or not tested yet: Dashboard alerts Due Soon/Due Now (#117, #37), mileage window (#118), five-scenario end-to-end tests (#119, #38; PR #128 open), nickname editing (#125), typed UI tests (#91). CI: develop 11/30 00:20 PST green: the Prototype job ran Install and test for Node and Python, so API and UI tests executed. main 10/22 green but scaffold only. Tests: Seven pytest files (vehicle and service-record APIs, label, engine, interval) and seven `tests/ui/*.test.js` page tests; `smoke_test.py`. |
-| 4. Word export (`develop`) | ✅ done | 231 issue citation(s) become small in-text tags; 67 issue(s) fill 3 table(s) in Appendix A. |
-| Ready to present | ⚠️ partial | The paper is now written in prose and the develop prototype runs with green CI and real tests, but alerts (#37), the end-to-end suite (#38) and release PR #110 are not done. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 10 of 10 stories have child issues (#37 has #117, #118; #38 has #119). 75 epic and story refs sit in §3 and §4; epics and stories belong in §2 only; `sp:` sits under pointed parents on #129, #122, #120, #115, #112, #111, #101 and #57 (double counting); #106 (closed) is not linked in the proposal; #59 hangs off epic #28, and #101, #112, #122 hang off task #49, not under a story; PR #128 shows no `Closes` line and PR #134 still has the template body; old draft PR #20 has no Closes line. |
+| 2. Paper §0–§8 (`main`, ≈ 24 of 45+ pages in §0–§4, ≈ 2 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ⚠️ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ⚠️ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. Link tables in place of prose: §4 Planned activities is a 55-row issue-link table under a template paragraph (CI gate G8); the document table in Specification and design documents is an index only. |
+| 3. Prototype complete | ⚠️ partial | Vehicle selection, service-record API and CRUD, manual entry and CSV import forms, dashboard with edit/delete, mileage entry, status-label recommendations for three service types. Not built or not tested yet: Dashboard alerts #117, #37 (PR #134 open), mileage window #118, five-scenario tests #119, #38 (PR #128 open), nickname editing #125. CI: main 12/2 17:55 PST and develop 12/1 21:19 PST green: the Prototype job ran Install and test for Node and Python, so API and UI tests executed. Tests: Seven pytest files (vehicle and service-record APIs, label, engine, interval) and seven `tests/ui/*.test.js` page tests; `smoke_test.py`. |
+| 4. Word export (`main`) | ✅ done | 232 issue citation(s) become small in-text tags; 68 issue(s) fill 3 table(s) in Appendix A. |
+| Ready to present | ⚠️ partial | Paper and prototype are now on main with green CI, but alerts (#37), the mileage window (#118) and the end-to-end suite (#38) are not merged; §1.2 and §4 Planned activities need prose. |
 
 **Epic and story links outside §2:** 75 on `develop`: `[story:#29]` in §3, `[story:#31]` in §3, `[story:#35]` in §3, `[story:#36]` in §3, `[story:#30]` in §4, `[epic:#27]` in §4, `[story:#29]` in §4, `[story:#31]` in §4, `[story:#32]` in §4, `[epic:#28]` in §4, `[story:#34]` in §4, `[story:#36]` in §4, and more. Your goals (epics) and objectives (stories) are cited in §2 only. Take these links out of the other sections.
 
@@ -461,16 +461,15 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Paper, what to write:** §1.2 is 103 words and still shows the template line "Briefly state the problem to solve in this project."; expand P1 and P2 and delete the line; §4 Planned activities and Specification and design documents still open with template sentences about CI gates G8 and G9; replace the table with prose on remaining work; §6 is a CPSC 491 plan but gives every objective a flat 10 hours and two sentences of assumptions; estimate each from the prototype state and name the risks; §7 gives one overall AI figure (10%) and never mentions the prototype code or tests; add shares and verification for them; §0-§4 is about 11,700 words, below the Final bar (more than 45 pages in §0-§4); add data-model and rejected-alternative prose to §4 design and grow §1.2.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): PR #110 (open, develop to main): release of Sprint 2 and 3; main is still scaffold with 25 placeholders; PR #128 (open, develop): five-scenario end-to-end validation for the engine (#119); PR #124, #123 (open, develop): Sprint 3 facts; file #122 and move #18 to Sprint 4; branches feature/98-sprint-3-review (8 commits), feature/59-four-labels and five more are not in develop.
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #134 (open, develop): dashboard alerts (#37), `prototype/web/dashboard.tsx`; fill its template body; PR #128 (open, develop): five-scenario end-to-end validation for the engine (#119); branches feature/37-dashboard-alerts (2 commits), feature/98-sprint-3-review (8), feature/59-four-labels (5) and three more are not in develop.
 
 **To do in Sprint 4:**
 
-1. Merge release PR #110 so main shows the prototype and the paper, with CI green on main, before Sprint 4 ends (Mon Dec 7).
-2. Move the 75 epic and story refs out of §3 and §4 into §2; remove `sp:` from #129, #122, #120, #115, #112, #111, #101, #57; link #106 and type #122.
-3. Replace the §4 Planned activities table and its template sentences with prose, expand §1.2 and delete its template line, for the Final paper (Sun Dec 20).
-4. Merge PR #128, then build dashboard alerts (#117), the mileage window (#118) and nickname editing (#125) and finish #91, before your presentation (Tue Dec 8).
-5. Remove the `login.py` scaffold (#54), re-estimate §6 hours per objective and add prototype code shares to §7, for the Final paper (Sun Dec 20).
-6. Grow §0-§4 toward the Final bar of more than 45 pages: data-model and rejected-alternative prose in §4 design; keep §5-§8 at 5-6 pages.
+1. Merge PR #134 and PR #128, then build the mileage window (#118) and nickname editing (#125), each with a test per acceptance criterion, before your presentation (Tue Dec 8).
+2. Move the 75 epic and story refs out of §3 and §4 into §2; remove `sp:` from #129, #122, #120, #115, #112, #111, #101, #57; link #106.
+3. Replace the §4 Planned activities table and its template sentences with prose, expand §1.2 and delete its template line, for the Final paper (Dec 20).
+4. Re-estimate §6 hours per objective from the prototype state and add prototype code and test shares to §7, for the Final paper (Dec 20).
+5. Grow §0-§4 toward the Final bar of more than 45 pages: data-model and rejected-alternative prose in §4 design; keep §5-§8 at 5-6 pages, for the Final paper (Dec 20).
 
 [↑ Back to all groups](#groups)
 
@@ -482,15 +481,15 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 19, about 27 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Get PR #113 (Goal 3 dashboard) green and merged so a UI exists for the Tue Dec 8 demo, then replace the 〈…〉 front matter.
+**Start here:** Replace the 〈…〉 front matter and write the §4 Implementation section covering all three prototype packages, so the paper matches the dashboard you demo on Tue Dec 8.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 13 of 14 stories have child issues; #30 has none; #28, #29 and #55 have only §4 writing tasks (#103, #104, #108). Story #30 has no child issue (its writing task #108 moved to #55); #28, #29, #55 have only §4 writing tasks; #112 (feature, new) carries `sp: 4`, hangs straight off epic #24 and is not linked in the proposal; #88 (feature) carries `sp:` under story #33, and #33 hangs off task #46; #56 carries `sp:` under pointed task #13; Five issues are not linked in the proposal: #83, #88, #91, #100, #112; #90 and #94 are bare links, not typed refs; `[task:#3]` is untyped and `[task:#69]` points to an epic; #69 is linked outside §2 and carries `sp:`; `[epic:#15]`, `[epic:#23]`, `[epic:#24]` are cited in §4; #50, #51, #83, #100 hang straight under epics; Story #30 and closed story #38 have no assignee; closed #73 and #74 have no Sprint milestone. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 14 of 14 stories have child issues; #28, #29, #30 and #55 have only §4 writing tasks (#103, #104, #114, #108). #28, #29, #30, #55 have only §4 writing tasks; the dashboard feature #112 hangs straight off epic #24, not under a story; #112 (closed) carries `sp: 4` under epic #24; #88 carries `sp:` under story #33; #56 under pointed task #13; Six issues are not linked in the proposal: #83, #88, #91, #100, #112, #114; #90 and #94 are bare links; `[task:#3]` is untyped and `[task:#69]` points to an epic; #69 is linked outside §2 and carries `sp:`; `[epic:#15]`, `[epic:#23]`, `[epic:#24]` are cited in §4; #33 hangs off task #46; Closed story #38 has no assignee; closed #73 and #74 have no Sprint milestone. |
 | 2. Paper §0–§8 (`develop`, ≈ 19 of 45+ pages in §0–§4, ≈ 2 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ⚠️ §1 Intro · ⚠️ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ⚠️ §4 Environment · ⚠️ §4 Specs · ⚠️ §4 Design · ✅ §4 Diagrams · ❌ §4 Implementation · ⚠️ §4 Planned activities · ⚠️ §5 Outcomes · ⚠️ §6 Timeline (CPSC 491) · ⚠️ §7 AI usage · ✅ §8 References. Template text 〈…〉 still in the header block (6). Link tables in place of prose: §4 Planned Activities (5 bullets) and Tracked Task Issues (about 30 bullets with one-line descriptions) are lists; Environment is bullets plus one paragraph; §5 is a bullet list. |
-| 3. Prototype complete | ⚠️ partial | Goal 1 network model plus Goal 2 detection: six rules, features, anomaly model, risk score with evidence, injected-ring validation and reports via `demo.py` and `validate.py` on synthetic data. Not built or not tested yet: Goal 3 dashboard (#28-#30, #55), search and tracing: no UI on develop; PR #113 builds it but is open. CI: develop 11/29 23:33 PST green; Prototype job ran Install and test (Python) on team code. main 11/17 14:24 PST still red on Repository harness (Run gates). Tests: Goal 1: 33 tests in two files; Goal 2: seven `test_goal2_*.py` files (features, heuristics, scoring, models, ground truth, review, integration); course `test_login.py`. |
+| 3. Prototype complete | ✅ done | All three goals on develop: network model, six-rule and anomaly detection with risk scores, and a Streamlit dashboard to search wallets, read evidence, view neighborhoods and trace hops. Not built or not tested yet: Dashboard writing for Objective 3.3 (#114) is open; nothing of the three goals is missing in code, but none of it is released to main yet. CI: develop 12/1 20:56 PST green; Prototype job ran Install and test (Python) on team code. main 11/17 14:24 PST still red on Repository harness (Run gates). Tests: Goal 1: 33 tests in two files; Goal 2: seven `test_goal2_*.py` files; Goal 3: six `test_goal3_*.py` files (app, data, graph, search, summary, trace); course `test_login.py`. |
 | 4. Word export (`develop`) | ⚠️ partial | 68 issue citation(s) become small in-text tags; 58 issue(s) fill 4 table(s) in Appendix A; your `proposal/to-word.lua` is not the current course version (Nov 18: it fits every picture to the page): replace it; 6 〈placeholder〉(s) are still in the text and would print in Word. |
-| Ready to present | ⚠️ partial | Goals 1 and 2 run from the command line with tests, but Goal 3 and any UI are not on develop (PR #113 open) and front matter, §5-§7 still carry template or thin text. |
+| Ready to present | ⚠️ partial | The prototype now runs end to end on develop with tests, but front matter still holds 〈…〉 and §5, §6, §7 and the implementation section are thin or missing. |
 
 **Epic and story links outside §2:** 3 on `develop`: `[epic:#15]` in §4, `[epic:#23]` in §4, `[epic:#24]` in §4. Your goals (epics) and objectives (stories) are cited in §2 only. Take these links out of the other sections.
 
@@ -498,16 +497,16 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Paper, what to write:** Front matter still holds 〈StableScope〉, 〈10〉, 〈Jiddak〉, 〈SNX-3〉, the author line and a 〈2026-05-17〉 date; replace every 〈…〉; §6 is this fall's sprints 1-6 (weeks 5-16): thin. Replace with the CPSC 491 plan: tasks = §2 objectives, milestones, hours, assumptions, in build order; §5 is a deliverables bullet list plus a stale "Prototype (starting Sprint 2)" section; write prose on what Goals 1 to 3 demonstrate and how to run them; §4 specs: Goal 3 now covers Objectives 3.1, 3.2 and 3.4 but not 3.3 (wallet summary, #30); Epic #23 and #24 specs still lack requirements and acceptance criteria; No §4 implementation section for `stablescope/` and `stablescope_detection/`; §7 is two table rows plus one sentence; §1 (155 words) and §1.1 are short.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): PR #113 (open, develop): Goal 3 investigation dashboard prototype integrating Goals 1 and 2, closes #112; does not count yet; develop is ahead of main: Goal 2 prototype and §4 prose are not on main; main CI is red; branch feat/69-goal1-network-model-prototype: 2 commits not in develop; merge or delete.
+**Merge first** (it doesn't count until it's in `develop` or `main`): develop is ahead of main: Goals 2 and 3 prototype and §4 prose are not on main; main CI is red; branch feat/69-goal1-network-model-prototype: 2 commits not in develop; merge or delete.
 
 **To do in Sprint 4:**
 
-1. Replace every 〈…〉 in the front matter, then rewrite §5 and §6 as prose; §6 is the CPSC 491 plan with hours, for the Final paper (Sun Dec 20).
-2. Merge PR #113 (Goal 3 dashboard) once CI is green, with a test per acceptance criterion for #28-#30 and #55, before your presentation (Tue Dec 8).
-3. Write a §4 Implementation section for `stablescope/`, `stablescope_detection/` and the dashboard; add requirements, acceptance criteria and open questions to the Epic #23 and #24 specs, and the Objective 3.3 stage.
-4. Rewrite §7 with tools, shares for the prototype code and how you verified, and expand §1 and §1.1, for the Final paper (Sun Dec 20).
-5. Create a child issue under #30 and assign it; drop sp: from #88, #56 and #112; link #83, #88, #91, #100, #112 as typed refs in §4; keep epic refs in §2.
-6. Fix the Run gates failure on main and release develop to main by PR at sprint end (Mon Dec 7).
+1. Replace every 〈…〉 in the front matter, then rewrite §5 and §6 as prose; §6 is the CPSC 491 plan with hours, for the Final paper (Dec 20).
+2. Write a §4 Implementation section for `stablescope/`, `stablescope_detection/` and `stablescope_dashboard/`, and add requirements, acceptance criteria and open questions to the Epic #23 and #24 specs.
+3. Finish the Objective 3.3 write-up (#114) and link it with typed refs in §4 along with #83, #88, #91, #100, #112.
+4. Rewrite §7 with tools, shares for the prototype code and how you verified, and expand §1 and §1.1, for the Final paper (Dec 20).
+5. Drop sp: from #88, #56 and #112; keep epic refs in §2 only; assign #38.
+6. Release develop to main by PR at sprint end (Mon Dec 7), fix the Run gates failure on main, and rehearse the dashboard demo before your presentation (Tue Dec 8).
 
 [↑ Back to all groups](#groups)
 
@@ -519,15 +518,15 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 22, about 24 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Build the spectator view (#69) so a runner position shows on a web page through Firestore; the demo on Thu Dec 3 and three stories wait on it.
+**Start here:** Merge PR #111, then build posts (#63, #74) so stories #30 and #31 can close; keep env files out of git.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 6 of 6 stories have child issues (#28-#33); 51 of 59 issues linked from the proposal. Not linked from `proposal/proposal.md`: #89, #94, #95, #96, #97 (11/26), #100, #105 (11/29) and new #109 (11/30); Stories #30 and #31 are cited in §4 (Goal 2 spec); epics and stories belong in §2 only. Feature and task refs in §5 belong in §4; `develop` is still the login scaffold; PRs #106, #107, #108 merged straight into `main` while `develop` exists; Stories #28, #29, #30, #31, #33 still open; features #63, #69, #71, #74 have no merged PR; Every PR closes an issue; one old direct commit (`.github` scaffold) on main and develop. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 6 of 6 stories have child issues (#28-#33); 51 of 59 issues linked from the proposal. Not linked from `proposal/proposal.md`: #89, #94, #95, #96, #97, #100, #105, #109 (all created from Sprint 2 on); Stories #30 and #31 are cited in §4 (Goal 2 spec); epics and stories belong in §2 only. Feature and task refs in §5 belong in §4; `develop` is still the login scaffold; PRs #106, #107, #108, #110 merged straight into `main` while `develop` exists; Stories #28 to #31 and #33 still open; features #63, #71, #74 have no merged PR (#69 merged in PR #110); Every PR closes an issue; one old direct commit (`.github` scaffold) on main and develop. |
 | 2. Paper §0–§8 (`main`, ≈ 22 of 45+ pages in §0–§4, ≈ 2 in §5–§8) | ⚠️ partial | ⚠️ §0 Abstract · ⚠️ §1 Intro · ⚠️ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ⚠️ §4 Specs · ⚠️ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ✅ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ⚠️ §7 AI usage · ⚠️ §8 References. Template text 〈…〉 still in the header block, §1 (2). Link tables in place of prose: §4 "Specification and design documents" is still a link table with a 〈…〉 note left under it; only the Goal 2 and Goal 3 specs are written out in prose. |
-| 3. Prototype complete | ⚠️ partial | Expo app with Firebase client, runner GPS tracking (`runner-app/tracking.js`), Firestore smoke test, pace calculation and baseline finish-time prediction (`prediction/finish_time.py`) on three simulated races. Not built or not tested yet: Spectator view (#69), posts (#63, #74), route map (#71); pace display in `App.js` is simulated; prediction not wired to GPS; stories #28-#31, #33 open. CI: main green 92dce9a (11/29 23:39 PST); Prototype job ran Node install and test (jest) and Python install and test on team code. develop green but only the login scaffold. Tests: 4 test files: `__tests__/App.test.js`, `__tests__/tracking.test.js` (jest), `prediction/test_pace.py`, `prediction/test_finish_time.py`; none for posts or spectator. |
+| 3. Prototype complete | ⚠️ partial | Expo app: runner GPS to Firestore every 5 seconds, a spectator screen (`spectator-view/SpectatorView.js`) showing a run's route and latest position, simulated pace, offline finish-time prediction. Not built or not tested yet: Posts (#63, #74) and spectator web page; route map (#71) only partly; pace in `App.js` is simulated; prediction not wired to GPS; stories #28-#31, #33 open. CI: main green d24736e (12/2 23:54 PST); Prototype job ran Node install and test (jest) and Python install and test on team code. develop green but only the login scaffold. Tests: 5 test files: `__tests__/App.test.js`, `tracking.test.js`, `spectator-view.test.js` (jest), `prediction/test_pace.py`, `test_finish_time.py`; none for posts. |
 | 4. Word export (`main`) | ⚠️ partial | 115 issue citation(s) become small in-text tags; 52 issue(s) fill 4 table(s) in Appendix A; 2 〈placeholder〉(s) are still in the text and would print in Word. |
-| Ready to present | ❌ not ready | Only phone-GPS-to-Firestore and offline pace and finish-time run; the spectator view and posts are unbuilt, and §0, §1, §1.1 and §4 design are still thin. |
+| Ready to present | ⚠️ partial | Phone GPS to Firestore to a spectator screen now runs with tests, but posts are unbuilt and §0, §1, §1.1 and §4 design are still thin. |
 
 **Epic and story links outside §2:** 2 on `main`: `[story:#30]` in §4, `[story:#31]` in §4. Your goals (epics) and objectives (stories) are cited in §2 only. Take these links out of the other sections.
 
@@ -535,16 +534,16 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Paper, what to write:** §0 Abstract still describes an ML performance-analysis app, not Goals 1-3; §1 and §1.1 keep a 〈Your survey〉 placeholder and a template quote block; §4 specs and design: Goals 2 and 3 are in prose (PR #108); write the Goal 1 spec, data model, data flow and decisions with rejected alternatives from `docs/`; §5 and §6 are now on `main` (PRs #106, #108); delete the HTML comments left in §5. §6 states hours and order but no assumptions list (sponsor, data, hardware); §7 contradicts itself (proposal "none written by AI" versus a member using AI for outlines and reference paragraphs); give one fraction per artifact; §8 has four entries, two bare of title; §1.1 needs prose on what this project does differently. About 13,000 words in §0-§8.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): branch develop - stale login scaffold; bring up to date with main or retire it.
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #111 (open, main) - historical race validation of finish-time prediction for #33; does not count yet; branch develop - stale login scaffold; bring up to date with main or retire it.
 
 **To do in Sprint 4:**
 
-1. Build the spectator view (#69) in `prototype/spectator-view/` so a runner position reaches a web page through Firestore, with a test per acceptance criterion, before your presentation (Thu Dec 3).
-2. Build posts (#63, #74) and the route map (#71) as far as the demo needs; wire `prediction/finish_time.py` to recorded GPS; each PR says `Closes #N`; merge by Dec 2.
-3. Link #89, #94-#97, #100, #105, #109 as typed refs in §4; move the [story:#30] and [story:#31] refs out of §4 and the feature refs out of §5; settle `develop` by Dec 2.
+1. Build posts (#63, #74) and finish the route map (#71) as far as the demo needs, with a test per acceptance criterion and `Closes #N` in each PR, for the Final paper (Dec 20).
+2. Merge PR #111, wire `prediction/finish_time.py` to recorded GPS, and update `prototype/README.md` and the empty `spectator-view/README.md` to match.
+3. Link #89, #94-#97, #100, #105, #109 as typed refs in §4; move the [story:#30] and [story:#31] refs out of §4 and the feature refs out of §5; settle `develop`.
 4. Delete the 〈Your survey〉 and 〈scaffold ships…〉 placeholders, the front-matter quote and the HTML comments in §5; keep env files out of git (`prototype/.env` is tracked).
-5. For the Final paper (Sun Dec 20): rewrite §0 to match Goals 1-3, expand §1 and §1.1 with prose on what you do differently, and write the Goal 1 spec and design prose in §4.
-6. For the Final paper (Sun Dec 20): make §7 consistent with a fraction per artifact, complete §8 entries, and grow §0-§4 past 45 pages, mostly in §4.
+5. For the Final paper (Dec 20): rewrite §0 to match Goals 1-3, expand §1 and §1.1 with prose on what you do differently, and write the Goal 1 spec and design prose in §4.
+6. For the Final paper (Dec 20): make §7 consistent with a fraction per artifact, complete §8 entries, and grow §0-§4 past 45 pages, mostly in §4.
 
 [↑ Back to all groups](#groups)
 
@@ -556,15 +555,15 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 27, about 19 to go) and 5–6 pages for §5–§8 (now ≈ 4); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Merge the Unknown-gating fix (#190) with tests, then re-run the family-gate evaluation; the gate is the one visible gap in the demo.
+**Start here:** Re-run the family-gate evaluation now that #190 is merged and update the stale 0% result in §4, then open the develop-to-main PR.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 10 of 16 stories have child issues; #67, #69, #70, #71, #84, #95 have none. Stories #67, #69, #70, #71, #84, #95 have no child feature, task or sub-task; Issues created since Sprint 2 and not in the proposal on develop: #190, #183, #172, #165, #163, #158, #157, #147, #103, #95; Stories #70 and #71 have no assignee or Sprint milestone; #103 and #186 are untyped, and #103 has no assignee, milestone or `sp:`; Tasks #172 (under epic #60) and #163 (under epic #58) hang straight under an epic and carry sp:1; task #161 carries sp:3 under a story; Wrong-kind refs: `[task:#67]` is a story; `[task:#169]`, `[task:#164]`, `[task:#162]` are sub-tasks; `[task:#88]`, `[task:#97]` are features; `[task:#186]` is untyped; Standalone tasks with no `sp:`: #188, #183, #168, #147, #112, #100, #85; tasks #140-#143 are cited in §3, not §4. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 10 of 16 stories have child issues; #67, #69, #70, #71, #84, #95 have none. Stories #67, #69, #70, #71, #84, #95 have no child feature, task or sub-task; Issues created since Sprint 2 and not in the proposal on develop: #190, #183, #172, #165, #163, #158, #157, #147, #103, #95; Stories #70 and #71 have no assignee or Sprint milestone; #103 and #186 are untyped, and #103 has no assignee, milestone or `sp:`; Tasks #172 (under epic #60) and #163 (under epic #58) hang straight under an epic and carry sp:1; tasks #161 and #190 carry sp: under a story; Wrong-kind refs: `[task:#67]` is a story; `[task:#169]`, `[task:#164]`, `[task:#162]` are sub-tasks; `[task:#88]`, `[task:#97]` are features; `[task:#186]` is untyped; Standalone tasks with no `sp:`: #188, #183, #168, #147, #112, #100, #85; tasks #140-#143 are cited in §3, not §4. |
 | 2. Paper §0–§8 (`develop`, ≈ 27 of 45+ pages in §0–§4, ≈ 4 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ⚠️ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ⚠️ §4 Environment · ⚠️ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ✅ §4 Planned activities · ✅ §5 Outcomes · ⚠️ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. |
-| 3. Prototype complete | ⚠️ partial | CLI and GUI run peak picking, channelizer, calibration with Unknown abstention, Captum attribution, transformer AMC, and now a waveform family gate (`family_gate.py`) with evaluation script. Not built or not tested yet: Family gate returns no Unknown for a tone or repeating chirp (#190 open, 0% against an 80% target); re-classifier stories #70, #71; channelizer not called by any entry point. CI: develop green 3d78b9f (11/29 21:31 PST); Repository harness green and Prototype job ran Install and test (Python) on team code. main is the 10-16 login scaffold, also green. Tests: `prototype/tests/` covers peak pickers, channelizer, calibration, attribution, pipeline, OFDM, training, transformer, modulation classifier, plus new `test_family_gate.py` and `test_waveform_cli.py`. |
+| 3. Prototype complete | ⚠️ partial | CLI and GUI run peak picking, channelizer, calibration with Unknown abstention, Captum attribution, transformer AMC, and a waveform family gate that now also returns Unknown for tones and chirps (#190). Not built or not tested yet: Re-classifier stories #70, #71; channelizer not called by any entry point; the proposal's family-gate results still report 0% Unknown for tone and chirp, from before PR #191. CI: develop green 994e717 (12/3 00:03 PST); Repository harness green and Prototype job ran Install and test (Python) on team code. main is the 10-16 login scaffold, also green. Tests: `prototype/tests/` covers peak pickers, channelizer, calibration, attribution, pipeline, OFDM, training, transformer, modulation classifier, plus new `test_family_gate.py` and `test_waveform_cli.py`. |
 | 4. Word export (`develop`) | ✅ done | 132 issue citation(s) become small in-text tags; 69 issue(s) fill 3 table(s) in Appendix A. |
-| Ready to present | ⚠️ partial | The CLI and GUI pipeline runs from develop with tests and the gate is merged; Unknown gating (#190) is open and §4 Environment, specs and §6 hours are not paper quality. |
+| Ready to present | ⚠️ partial | The CLI and GUI pipeline runs from develop with tests and the Unknown gate is fixed; §4 Environment, specs and §6 hours are not paper quality, and main is still the scaffold. |
 
 **Issues under no story, without points:** 9: #85, #100, #103, #112, #147, #168, #176, #183, #188. An issue can exist without a story, but then it carries its own `sp:`. Give each of these its points.
 
@@ -576,12 +575,12 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **To do in Sprint 4:**
 
-1. Merge #190 (Unknown for tone and repeating chirp, at least 80% at 10 dB and above) with tests and re-run the evaluation before your presentation (Thu Dec 3).
-2. Check a fresh clone: one documented CLI command runs peak picking through attribution on a sample capture, and `prototype/README.md` matches it, before your presentation (Thu Dec 3).
-3. Open the sprint-end develop-to-main PR by Dec 2 so main carries the real prototype; link #190, #183, #172, #165, #163, #158, #157, #147, #103, #95 as typed refs in §4.
-4. Add children to stories #67, #69, #70, #71, #84, #95, assign #70 and #71 with a Sprint milestone, and type #103 and #186.
-5. For the Final paper (Sun Dec 20): add an hours column to §6, a reason per tool in §4 Environment, specs for Goals 4 and 5, and expand §1.2.
-6. For the Final paper (Sun Dec 20): grow §0-§4 toward the 45-page bar and address the Preview feedback.
+1. Re-run the family-gate evaluation after #190 and replace the 0% Unknown result and Table 4 in §4 with the new numbers, for the Final paper (Dec 20).
+2. Check a fresh clone: one documented CLI command runs peak picking through attribution on a sample capture, and `prototype/README.md` matches it.
+3. Open the sprint-end develop-to-main PR so main carries the real prototype; link #190, #183, #172, #165, #163, #158, #157, #147, #103, #95 as typed refs in §4.
+4. Add children to stories #67, #69, #70, #71, #84, #95, assign #70 and #71 with a Sprint milestone, type #103 and #186, and drop `sp:` from #161 and #190.
+5. For the Final paper (Dec 20): add an hours column to §6, a reason per tool in §4 Environment, specs for Goals 4 and 5, and expand §1.2.
+6. For the Final paper (Dec 20): grow §0-§4 toward the 45-page bar and address the Preview feedback.
 
 [↑ Back to all groups](#groups)
 
@@ -593,32 +592,32 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 8, about 38 to go) and 5–6 pages for §5–§8 (now ≈ 1); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Fix the README run path and run it from a fresh clone, then merge persistence (#57); the demo needs a saved assignment to survive a restart.
+**Start here:** Fix the README run path and run it from a fresh clone, then merge persistence (#57) so a saved assignment survives a restart.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 9 of 9 stories have child features and tasks; 84 of 106 issues linked, 33 closed; stories #19-#26 still open. Tasks #57, #61, #62 have PRs #145, #147, #148 closed without merging; PRs #155 and #161 are open against `develop`; #93, #94, #124 have no Sprint milestone; #13 has no assignee or milestone; #139, #125 (3 assignees), #130, #129, #127, #126, #123, #122 (2), #111 and #107 (4) break one-assignee-per-issue; Not in proposal since Sprint 2: #159, #158, #157, #131, #124, #113, #107; refs `#139`, `#137`, `#136`, `#130`, `#129`, `#127` are bare, #119 has a wrong URL; Merged PR #150 has no Closes; older PRs #1, #3, #4, #9, #36, #117 lack issues. |
-| 2. Paper §0–§8 (`develop`, ≈ 8 of 45+ pages in §0–§4, ≈ 1 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ⚠️ §1 Intro · ⚠️ §1.1 Related work · ⚠️ §1.2 Problem · ✅ §2 Goals · ⚠️ §3 Approaches · ⚠️ §4 Environment · ⚠️ §4 Specs · ⚠️ §4 Design · ⚠️ §4 Diagrams · ❌ §4 Implementation · ⚠️ §4 Planned activities · ⚠️ §5 Outcomes · ⚠️ §6 Timeline (CPSC 491) · ❌ §7 AI usage · ⚠️ §8 References. Link tables in place of prose: §4 Planned Activities is a 21-row issue table plus one-line task sentences; §1.1 is a table with its new prose inside an HTML comment. |
-| 3. Prototype complete | ⚠️ partial | Electron, React and Vite UI (`prototype/A.M.I.Y.A.ui/`: dashboard, course and task modals, hourly schedule, progress bar) on in-memory sample data; the Python core is not wired to it. Not built or not tested yet: Local storage and persistence (#57), edit/delete and confirmation (#61, #62), suggested deadline and override, reminders; stories #19-#26 open. CI: develop green cb68d02 (11/29 23:51 PST); Prototype job ran Node install and Python install and test, but the UI has no test script and the Python test file name may not be collected. Tests: One file, `A.M.I.Y.A.core/tests/TestAssignments.py`; its name does not match pytest discovery. No UI tests. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 9 of 9 stories have child features and tasks; 84 of 106 issues linked, 33 closed; stories #19-#26 still open. Tasks #57, #61, #62 are closed but their PRs #145, #147, #148 were closed unmerged; PR #155 is open against `develop`; #93, #94, #124 have no Sprint milestone; #13 has no assignee or milestone; #139, #125 (3 assignees), #130, #129, #127, #126, #123, #122 (2), #111 and #107 (4) break one-assignee-per-issue; Not in proposal since Sprint 2: #159, #158, #157, #131, #124, #113, #107; refs `#139`, `#137`, `#136`, `#130`, `#129`, `#127` are bare, #119 has a wrong URL; Merged PR #150 has no Closes; older PRs #1, #3, #4, #9, #36, #117 lack issues. |
+| 2. Paper §0–§8 (`develop`, ≈ 8 of 45+ pages in §0–§4, ≈ 1 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ⚠️ §1 Intro · ⚠️ §1.1 Related work · ⚠️ §1.2 Problem · ✅ §2 Goals · ⚠️ §3 Approaches · ⚠️ §4 Environment · ⚠️ §4 Specs · ⚠️ §4 Design · ⚠️ §4 Diagrams · ❌ §4 Implementation · ⚠️ §4 Planned activities · ⚠️ §5 Outcomes · ⚠️ §6 Timeline (CPSC 491) · ❌ §7 AI usage · ⚠️ §8 References. Link tables in place of prose: §4 Planned Activities is a 21-row issue table plus one-line task sentences; §1.1 is a table whose four prose paragraphs are still inside an HTML comment. |
+| 3. Prototype complete | ⚠️ partial | Electron, React and Vite UI (`prototype/A.M.I.Y.A.ui/`: dashboard, course and task modals, hourly schedule, progress bar) plus a new IPC bridge to the Python core; sample data resets on restart. Not built or not tested yet: Local storage and persistence (#57), edit/delete and confirmation (#61, #62; branches unmerged), suggested deadline and override, reminders; stories #19-#26 open. CI: develop green 62f8ead (12/2 23:16 PST); Prototype job ran Node install and test and Python install and test; the Python test file name may not be collected. Tests: `A.M.I.Y.A.ui/test/dataPayloads.test.js` (node --test) and `A.M.I.Y.A.core/tests/TestAssignments.py`, whose name does not match pytest discovery. No UI component tests. |
 | 4. Word export (`develop`) | ⚠️ partial | 102 issue citation(s) become small in-text tags; 84 issue(s) fill 5 table(s) in Appendix A; your `proposal/to-word.lua` is not the current course version (Nov 18: it fits every picture to the page): replace it. |
-| Ready to present | ❌ not ready | The UI shell runs on sample data and the README is real, but nothing persists, most stories are open, one Python test exists, and §6, §7 and §4 implementation are unwritten. |
+| Ready to present | ❌ not ready | The UI shell runs on sample data and the README is real, but nothing persists, most stories are open, and §6, §7 and §4 implementation are unwritten. |
 
 **Issues under no story, without points:** 35: #122, #123, #125, #126, #127, #129, #130, #137, #142, #157, #158, #159, #8, #10, #11, #12, #13, #15, #31, #32, and more. An issue can exist without a story, but then it carries its own `sp:`. Give each of these its points.
 
 **Issues outside your epics, not linked yet:** 25 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 7 of them aren't linked anywhere yet: #157, #158, #159, #107, #113, #124, #131. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
 
-**Paper, what to write:** §1.1: the four paragraphs comparing Reclaim.ai, Lifestack.ai, MyStudyLife and Muse sit inside an HTML comment and do not render; remove the comment markers and check citations against §8; §6 Timeline lists this fall's sprints, the wrong content. Write the CPSC 491 plan: objectives as tasks, hours, build order, assumptions; §7 AI Usage is five words. Disclose tools, tasks, fraction per artifact and how the team verified output; §4 Environment gives no reason per tool; specs are short summaries; no Implementation section; §5 omits how to run; §1.2 is 68 words; §8 has four sources; §4 design is wireframes and class diagrams only: add system context, components, ER data model, data flow and decisions in prose; about 4,300 words in §0-§8.
+**Paper, what to write:** §1.1: the table now has a "Why ours differs" column, but the four paragraphs comparing Reclaim.ai, Lifestack.ai, MyStudyLife and Muse are still inside an HTML comment; remove the markers and check against §8; §6 Timeline lists this fall's sprints, the wrong content. Write the CPSC 491 plan: objectives as tasks, hours, build order, assumptions; §7 AI Usage is five words. Disclose tools, tasks, fraction per artifact and how the team verified output; §4 Environment gives no reason per tool; specs are short summaries; no Implementation section; §5 omits how to run; §1.2 is 68 words; §8 has four sources; §3 is now one paragraph group per goal but names no rejected alternatives; §4 design is wireframes and class diagrams only: add context, components, ER data model, data flow and decisions in prose.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): PR #155 (open, develop) - frontend class diagram, task #130, `docs/design/diagrams/classdiagram-frontend.md`; PR #161 (open, develop) - §3 Proposed Approaches, closes #158; branches Task/57-structured-local-data, Task/62-confirmation-intercept, task/61-edit-delete-buttons: unmerged commits behind closed PRs; branches task/122-high-level-architecture-diagram, task/141-planned-activities: unmerged §4 writing.
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #155 (open, develop) - frontend class diagram, task #130, `docs/design/diagrams/`; branches Task/57-structured-local-data, Task/62-confirmation-intercept, task/61-edit-delete-buttons: unmerged commits behind closed PRs; branches task/122-high-level-architecture-diagram, task/141-planned-activities, task/126-sequence-diagram, 123-system-context-diagram: unmerged diagram and §4 writing.
 
 **To do in Sprint 4:**
 
-1. Fix the `prototype/README.md` run path (`amiya-ui` should be `A.M.I.Y.A.ui`) and run the steps from a fresh clone before your presentation (Thu Dec 3).
-2. Build local persistence (#57) and edit/delete with confirmation (#61, #62) from the unmerged branches, merge with `Closes #N` by Dec 2, then wire the core to the UI so a saved assignment survives a restart.
-3. Rename `TestAssignments.py` to `test_assignments.py`, add a `test` script and UI tests, one per acceptance criterion in `docs/specs/specs-G1.md` to `specs-G3.md`.
-4. Remove the HTML comment around the §1.1 paragraphs, merge #161 and #155, link #159, #158, #157, #131, #124, #113, #107 as typed refs, and give #93, #94, #124 a milestone.
-5. For the Final paper (Sun Dec 20): rewrite §6 as the CPSC 491 plan, §7 as a real AI disclosure, and add §4 Environment reasons and an Implementation section.
-6. For the Final paper (Sun Dec 20): carry specs, the ER design and class diagrams into §4 prose, expand §1.2 and §8, and grow §0-§4 past 45 pages.
+1. Fix the `prototype/README.md` run path (`amiya-ui` should be `A.M.I.Y.A.ui`) and run the steps from a fresh clone, for the Final paper (Dec 20).
+2. Build local persistence (#57) and edit/delete with confirmation (#61, #62) from the unmerged branches, merged with `Closes #N`, so a saved assignment survives a restart.
+3. Rename `TestAssignments.py` to `test_assignments.py`, add UI tests, one per acceptance criterion in `docs/specs/specs-G1.md` to `specs-G3.md`.
+4. Remove the HTML comment around the §1.1 paragraphs, merge #155, link #159, #158, #157, #131, #124, #113, #107 as typed refs, and give #93, #94, #124 a milestone.
+5. For the Final paper (Dec 20): rewrite §6 as the CPSC 491 plan, §7 as a real AI disclosure, and add §4 Environment reasons and an Implementation section.
+6. For the Final paper (Dec 20): carry specs, the ER design and class diagrams into §4 prose, expand §1.2 and §8, and grow §0-§4 past 45 pages.
 
 [↑ Back to all groups](#groups)
 
@@ -630,32 +629,32 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 13, about 33 to go) and 5–6 pages for §5–§8 (now ≈ 2); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Approve and re-run CI on `develop` so the Prototype job runs, then build the process manager and log viewer; the demo needs more than the file view.
+**Start here:** Review and merge PR #186 with its tests, then use the same pattern for the malware behaviors and response controls.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 18 of 18 stories have child issues (feature, task, sub-task); epics #22 and #23 sit above them; 115 of 116 issues linked. About 40 Sprint 4 children (#136-#175, minus #140) plus #114, #115 have no Sprint milestone; none of #136-#175 is closed; `sp:` remains on #99, a task under story #25; points belong on the story only; #177 has no assignee; #88 and #92 have none; #79, #80, #81, #44 and #45 have several; #177, #91 and #92 are untyped issues cited as `[task:#N]`; #182 (PR #183 open) is not in the proposal; PR #50 (Goal 2 spec, closed) has no issue; §1 cites task #113, which belongs in §4. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 18 of 18 stories have child issues (feature, task, sub-task); epics #22 and #23 sit above them; 116 of 117 issues linked. About 40 Sprint 4 children (#136-#175, minus #140) plus #114, #115 still have no Sprint milestone; none of #136-#175 is closed; `sp:` remains on #99, a task under story #25; points belong on the story only; New #184 (Presentation Discussion Meeting) has no assignee and is not in the proposal; #177, #88 and #92 also have no assignee; #184, #177, #91 and #92 are untyped issues; #177, #91 and #92 are cited as `[task:#N]`; Stories #32 to #41 still have no Sprint milestone; PR #50 (closed) has no issue; §1 cites task #113, which belongs in §4. |
 | 2. Paper §0–§8 (`develop`, ≈ 13 of 45+ pages in §0–§4, ≈ 2 in §5–§8) | ✅ done | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ✅ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. Link tables in place of prose: §4 "Specification and design documents" opens with a link table, but each document then gets a prose summary; planned activities are prose with refs. |
-| 3. Prototype complete | ⚠️ partial | PySide6 start menu loads a sample or JSON scenario validated by Pydantic; user browses, inspects (content and file information, PR #178), creates and deletes simulated files in memory; Ollama generator script. Not built or not tested yet: Process manager, log and network viewers, malware behaviors, response and lifecycle controls, scenario configuration, NRP.ai integration, action log, report, hints (#139-#175). CI: develop push run ba6b203 (11/29 14:02 PST) is action_required: no job ran. Last green develop run was 11/12 (2a0c3b8) and main green 11/11 (ec16018), Python install and test on team code. Tests: 5 test files plus `conftest.py` in `prototype/tests/`: scenario model, loader, simulation engine, scenario generator, UI (Qt offscreen); none for unbuilt stories. |
-| 4. Word export (`develop`) | ⚠️ partial | 181 issue citation(s) become small in-text tags; 120 issue(s) fill 5 table(s) in Appendix A; your `proposal/to-word.lua` is not the current course version (Nov 18: it fits every picture to the page): replace it. |
-| Ready to present | ❌ not ready | The paper sections are now complete, but the prototype shows only the file view and JSON loader; most of the 18 stories are unbuilt and the latest develop CI did not run. |
+| 3. Prototype complete | ⚠️ partial | PySide6 start menu loads a sample or JSON scenario validated by Pydantic; user browses, inspects (content and file information), creates and deletes simulated files in memory; Ollama generator script. Not built or not tested yet: Process manager, log and network viewers (PR #186 open), malware behaviors, response and lifecycle controls (#32 open), NRP.ai integration, action log, report, hints. CI: develop push run aafda98 (12/2 23:19 PST) is green: Prototype build & tests ran the Python install and test steps on team code. main last green 11/11 (ec16018). Tests: 5 test files plus `conftest.py` in `prototype/tests/`: scenario model, loader, simulation engine, scenario generator, UI (Qt offscreen); none for unbuilt stories. |
+| 4. Word export (`develop`) | ✅ done | 182 issue citation(s) become small in-text tags; 121 issue(s) fill 5 table(s) in Appendix A. |
+| Ready to present | ❌ not ready | The paper is complete but short, and the prototype on develop still shows only the file view and JSON loader; the process, log and network views are in open PR #186. |
 
-**Issues under no story, without points:** 7: #140, #177, #13, #88, #91, #92, #134. An issue can exist without a story, but then it carries its own `sp:`. Give each of these its points.
+**Issues under no story, without points:** 8: #140, #177, #184, #13, #88, #91, #92, #134. An issue can exist without a story, but then it carries its own `sp:`. Give each of these its points.
 
-**Issues outside your epics, not linked yet:** 13 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 1 of them aren't linked anywhere yet: #182. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
+**Issues outside your epics, not linked yet:** 14 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 1 of them aren't linked anywhere yet: #184. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
 
-**Paper, what to write:** §5 Outcomes, §6 CPSC 491 plan (19 tasks, hours, five phases, six assumptions), §7 and §8 (nine sources) are now real text on `develop` (PRs #179, #181); §6 owners are written as account handles; use role names. §7 gives one 75% estimate for all three artifacts; add per-tool tasks in more detail; §4 Planned activities mixes Sprint 2 history with Sprint 4 work; move finished items to a short record and describe the remaining spring work; §0-§8 is about 7,500 words, far from the Final bar of more than 45 pages in §0-§4; grow §4 design and specs, not §5-§8; `develop` holds all of this; `main` still has the older text with 14 placeholders.
+**Paper, what to write:** §5 Outcomes, §6 CPSC 491 plan (19 tasks, hours, five phases, six assumptions), §7 and §8 (nine sources) are real text on `develop`; unchanged since the last edition; §6 owners are written as account handles; use role names. §7 gives one 75% estimate for all three artifacts; add per-tool detail; §4 Planned activities mixes Sprint 2 history with Sprint 4 work; move finished items to a short record and describe the remaining spring work; §0-§8 is about 7,500 words, far from the Final bar of more than 45 pages in §0-§4; grow §4 design and specs, not §5-§8; `develop` holds all of this; `main` still has the older text with 14 placeholders.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): PR #183 (open, develop) - Word converter update, closes #182; branch develop - holds the full proposal (70k characters versus 50k on main) and the latest prototype; release it to main at sprint end; branch 182-word-converter: 1 commit not in develop.
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #186 (open, develop) - simulated process, log and network views, with tests; branch develop - holds the full proposal (71k characters versus 50k on main) and the latest prototype; release it to main; branch copilot/simulated-managers: 6 commits not in develop (PR #186).
 
 **To do in Sprint 4:**
 
-1. Approve and re-run the CI workflow on `develop` (run ba6b203 shows action_required) so the Prototype job confirms the tests pass before your presentation (Thu Dec 3).
-2. Build the simulated process manager, log viewer and network viewer (#139, #143, #105 design) with a test per acceptance criterion, merged by Dec 2 for the Thu Dec 3 demo.
-3. Add a Sprint milestone to #136-#175, #114, #115; give #88, #92 and #177 one owner; remove `sp:` from #99; merge PR #183 and link #182 in §4 by Dec 2.
-4. Release `develop` to `main` at sprint end (Dec 2) with a PR that has `Closes #N`, so main carries the finished paper and prototype.
-5. For the Final paper (Sun Dec 20): grow §0-§4 past 45 pages, mostly §4 design and specs, trim the Sprint 2 history in Planned activities, replace handles in §6 with roles.
-6. For the Final paper (Sun Dec 20): update §4 implementation and §5 as malware behaviors, response controls and AI generation land, and address the Preview feedback.
+1. Review and merge PR #186 so the process, log and network views are on `develop`, with a test per acceptance criterion; update §4 implementation to match.
+2. Add a Sprint milestone to #136-#175, #114, #115 and the stories #32-#41; give #88, #92, #177 and #184 one owner; remove `sp:` from #99; link #184 in §4.
+3. Build the remaining stories (malware behaviors, response controls #32, action log, report, hints) so the prototype is fully functional for the Final paper (Dec 20).
+4. Release `develop` to `main` with a PR that has `Closes #N`, so main carries the finished paper and prototype.
+5. For the Final paper (Dec 20): grow §0-§4 past 45 pages, mostly §4 design and specs, trim the Sprint 2 history in Planned activities, replace handles in §6 with roles.
+6. For the Final paper (Dec 20): update §4 implementation and §5 as each feature lands, and address the Preview feedback.
 
 [↑ Back to all groups](#groups)
 
@@ -671,9 +670,9 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 4 of 8 stories have child issues (#30, #31, #32, #33); #26-#29 have none; 56 of 60 issues linked. Stories #26, #27, #28, #29 (game demo) still have no child feature, task or sub-task; Not linked from `proposal/proposal.md`: #117, #115, #43; the Planned activities table uses plain `#N` links, only 10 typed refs; Tasks #115 (under #33), #101 and #46 (under #32) carry `sp:` under a story; points belong on the story only; Standalone #117, #94, #80, #78, #76, #74 have no `sp:`; #94, #80 and #43 are untyped; #43 has no Sprint milestone; Stories #26-#30, #32, #33 each have 2 assignees; epics #24 and #25 have none. Every recent PR closes an issue. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 4 of 8 stories have child issues (#30, #31, #32, #33); #26-#29 have none; 56 of 60 issues linked. Stories #26, #27, #28, #29 (game demo) still have no child feature, task or sub-task; Not linked from `proposal/proposal.md`: #117, #115, #43; the Planned activities table uses plain `#N` links, only 10 typed refs; Tasks #115 (under #33) and #46 (under #32) carry `sp:` under a story; #101 is now closed but still carries `sp:`; Standalone #117, #94, #80, #78, #76, #74 have no `sp:`; #94, #80 and #43 are untyped; #43 has no Sprint milestone; Stories #26-#30, #32, #33 each have 2 assignees; epics #24 and #25 have none. Every recent PR closes an issue. |
 | 2. Paper §0–§8 (`develop`, ≈ 17 of 45+ pages in §0–§4, ≈ 0 in §5–§8) | ⚠️ partial | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ⚠️ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ⚠️ §4 Planned activities · ⚠️ §5 Outcomes · ⚠️ §6 Timeline (CPSC 491) · ⚠️ §7 AI usage · ⚠️ §8 References. Link tables in place of prose: §4 "Planned activities" is a 57-row table with no prose; §1.2 and §2 keep a table and a bullet list beside the new prose. |
-| 3. Prototype complete | ⚠️ partial | CMake project (SDL3, Assimp, ImGui, GLM) in `prototype/engine/` and `prototype/game/`: ECS core, transform, mesh and camera components, orbit camera, renderer, model loader with a sample model. Not built or not tested yet: Game demo stories #26-#29 (headers only in `prototype/game/include/`), multiplatform proof (#31), lighting (#93), texture parser (#97, branch unmerged), loop cycle (#101), editor (#33). CI: develop green 106b0ef (11/30 20:12 PST); Prototype job detected CMake, installed graphics libraries, configured, built C++ and ran Tests (CMake). main is older. Tests: README names target `test_engine_components` (`tests/test.cpp`, basic ECS checks); no tests for camera, renderer, model loading or game code. |
+| 3. Prototype complete | ⚠️ partial | CMake project (SDL3, Assimp, ImGui, GLM) in `prototype/engine/` and `prototype/game/`: ECS core, transform, mesh and camera components, orbit camera, renderer, model loader, loop cycle. Not built or not tested yet: Game demo stories #26-#29 (headers only in `prototype/game/include/`), multiplatform proof (#31), lighting (#93), texture parser (#97, branch unmerged), editor (#33, branch unmerged). CI: develop green 967147a (12/2 16:31 PST); Prototype job detected CMake, installed graphics libraries, configured, built C++ and ran Tests (CMake). main is older. Tests: README names target `test_engine_components` (`tests/test.cpp`, basic ECS checks); no tests for camera, renderer, model loading or game code. |
 | 4. Word export (`develop`) | ✅ done | 91 issue citation(s) become small in-text tags; 66 issue(s) fill 3 table(s) in Appendix A. |
 | Ready to present | ❌ not ready | The engine builds and a basic ECS test passes, but no game demo exists; §4 design, planned activities and §5-§8 are not paper quality. |
 
@@ -683,15 +682,15 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Paper, what to write:** §4: `## Implementation` is a level-2 heading, so Diagrams, Specs and Planned activities fall outside §4 in the converted paper; make it `###`; §6 is a 2-row table (two objectives, no assumptions); write the full CPSC 491 plan: every §2 objective, hours, milestones, build order, assumptions; §5 is two paragraphs but does not name the repository, say what the prototype demonstrates today, or how to run it; §7 names ChatGPT and Gemini with tasks and verification but gives no fraction per artifact; §8 still has four bare URLs with no author or title; §4 design: system context and components exist; add data model, data flow, decisions with rejected alternatives and what is not designed. §0-§8 about 9,000 words.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): branch 97/Texture-Parser - 3 commits not in develop (#97); branch develop - holds the fuller paper and prototype; main is older, release it at sprint end (Wed Dec 2).
+**Merge first** (it doesn't count until it's in `develop` or `main`): branch 97/Texture-Parser - 3 commits not in develop (#97); branch 33-objective-24-implement-visual-editor... - 1 commit not in develop (#33); branch develop - holds the fuller paper and prototype; main is older, release it to main.
 
 **To do in Sprint 4:**
 
-1. Build a first playable slice of the game demo (enemies, #26, then the loop #27) in `prototype/game/` with a test per acceptance criterion before your presentation (Thu Dec 3).
-2. Change `## Implementation` to `### Implementation`, fix the 〈…〉 title in `prototype/README.md`, merge the texture parser (#97), and release develop to main by Dec 2.
+1. Build a first playable slice of the game demo (enemies #26, using the new loop cycle) in `prototype/game/` with a test per acceptance criterion, so the prototype is fully functional by the Final paper (Dec 20).
+2. Change `## Implementation` to `### Implementation`, fix the 〈…〉 title in `prototype/README.md`, merge the texture parser (#97) and the editor branch (#33), and release develop to main.
 3. Create child issues under stories #26-#29, remove `sp:` from #115, #101 and #46, give standalone issues `sp:`, and link #117, #115, #43 with typed refs.
-4. For the Final paper (Sun Dec 20): write §6 as the CPSC 491 plan for every §2 objective with hours and assumptions; extend §5 and §7 with fractions per artifact; complete §8.
-5. For the Final paper (Sun Dec 20): replace the Planned activities table with prose, add data model, data flow and decisions to §4 design, and grow §0-§4 past 45 pages.
+4. For the Final paper (Dec 20): write §6 as the CPSC 491 plan for every §2 objective with hours and assumptions; extend §5 and §7 with fractions per artifact; complete §8.
+5. For the Final paper (Dec 20): replace the Planned activities table with prose, add data model, data flow and decisions to §4 design, and grow §0-§4 past 45 pages.
 
 [↑ Back to all groups](#groups)
 
@@ -703,27 +702,29 @@ Each card covers the three rules and the Word export, using the best of `main` a
 
 **Sprint 4 bar:** the whole paper, §0–§8, more than 50 pages without the Appendix at the Final (Dec 20): more than 45 pages in §0–§4 (now ≈ 33, about 13 to go) and 5–6 pages for §5–§8 (now ≈ 7); and a fully functional prototype with a test per acceptance criterion.
 
-**Start here:** Merge PRs #148 and #149, then release develop to main so `main` carries the green harness and the Sprint 4 paper.
+**Start here:** Merge release PR #151 and confirm `main` passes the Repository harness, then link #150 in §4.
 
 | Rule | Status | What I found |
 |---|---|---|
-| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 7 of 9 stories have child issues (#14, #15, #17-#21); closed #5 and #16 have none. Closed stories #5 and #16 have no child issues; PRs #75 and #35 have no `Closes #N`, both closed and old; every PR since #129 (through #149) closes an issue. |
+| 1. PRs ↔ issues ↔ proposal | ⚠️ gaps | 7 of 9 stories have child issues (#14, #15, #17-#21); closed #5 and #16 have none. Closed stories #5 and #16 have no child issues; New task #150 (release 0.6, PR #151) is not linked from `proposal/proposal.md`; add it in §4; PRs #75 and #35 have no `Closes #N`, both closed and old; every PR since #129 (through #151) closes an issue. |
 | 2. Paper §0–§8 (`develop`, ≈ 33 of 45+ pages in §0–§4, ≈ 7 in §5–§8) | ✅ done | ✅ §0 Abstract · ✅ §1 Intro · ✅ §1.1 Related work · ✅ §1.2 Problem · ✅ §2 Goals · ✅ §3 Approaches · ✅ §4 Environment · ✅ §4 Specs · ✅ §4 Design · ✅ §4 Diagrams · ✅ §4 Implementation · ✅ §4 Planned activities · ✅ §5 Outcomes · ✅ §6 Timeline (CPSC 491) · ✅ §7 AI usage · ✅ §8 References. Link tables in place of prose: Table 9 indexes the specs and design doc, Table 11 is the CPSC 491 schedule and Table 12 the objective status; each is backed by prose, so no section depends on a table alone. |
-| 3. Prototype complete | ⚠️ partial | Detector, SQLite store, Ethereum poller, SonarX Snowflake-share source and cross-check (#124, #136), five-hack replay, false-alarm evaluation, Slack notifier, FastAPI API, dashboard, demo mode. Not built or not tested yet: No live SonarX stream; false alarms on the SonarX window (#123, access ended), both-sides check (#120) and stretch #19 not done; replay met target on 3 of 5. CI: develop c8735e9 green 11/30 18:00 PST, harness and Prototype job (Install and test, Python) both passed; main d7d3473 (11/28 12:57 PST, release 0.5) harness failed at Run gates. Tests: Six files in `prototype/tests/` (detector, live loop, baseline, data pipeline, SonarX check, SonarX evaluation); PR #148 also edits the SonarX evaluation test, still open. |
+| 3. Prototype complete | ⚠️ partial | Detector, SQLite store, Ethereum poller, SonarX Snowflake-share source and cross-check (#124, #136), five-hack replay, false-alarm evaluation, Slack notifier, FastAPI API, dashboard, demo mode. Not built or not tested yet: No live SonarX stream; SonarX false-alarm count (#123) not run, access ended; both-sides check (#120) and stretch #19 not done; replay met target on 3 of 5. CI: develop 5429910 green 12/1 18:52 PST, harness and Prototype job (Install and test, Python) both passed; main d7d3473 (11/28 12:57 PST, release 0.5) harness failed at Run gates. Tests: Six files in `prototype/tests/` (detector, live loop, baseline, data pipeline, SonarX check, SonarX evaluation); no test added since the last edition. |
 | 4. Word export (`develop`) | ✅ done | 100 issue citation(s) become small in-text tags; 62 issue(s) fill 4 table(s) in Appendix A. |
-| Ready to present | ⚠️ partial | Paper has every section at paper quality and the prototype runs in four modes on green develop CI; SonarX false-alarm count (#123) is not run and main's last harness run failed. |
+| Ready to present | ⚠️ partial | Paper has every section at paper quality and the prototype runs in four modes on green develop CI; SonarX false-alarm count (#123) will not be run and main's last harness run failed. |
 
-**Paper, what to write:** §0-§4 is about 16,400 words on develop (§4 10,900), roughly 33 pages against the 45-page Final bar; add about 6,000 words, mostly in §4 and §1; `main` still lacks everything merged to develop since release 0.5 (§3 Orbit example, §5-§7 updates, Tables 10 and 12); release develop to main at the end of Sprint 4; §5 describes the SonarX load but not the cross-check (#136) or the user-test result (#122); add both, plus the objective status of Table 12; §6 line "3.2 is unchanged" still sits beside the four finished sessions; reword it so the schedule and Table 12 agree; §7 now gives a git blame fraction per artifact and the check that caught draft errors; add which parts the team rewrote by hand.
+**Issues outside your epics, not linked yet:** 24 issue(s) sit under no epic. That's fine as long as each carries its own `sp:`: your goals and objectives were set earlier, and such an issue can be linked from any place in `proposal.md`, the Appendix included. 1 of them aren't linked anywhere yet: #150. Link each one where the paper talks about that work, or list it in the Appendix. Issues created before Sprint 2, before your goals and objectives were final, don't need to be in the proposal and are not counted.
 
-**Merge first** (it doesn't count until it's in `develop` or `main`): PR #148 - SonarX false-alarm count not run (#123), proposal.md and a test; open against develop; PR #149 - share listing for Objective 2.4 (#120) in the Goal 2 spec; open against develop; branch 93-cpsc491-timeline: 1 commit not in develop; §6 already merged, so delete or merge; develop to main - all Sprint 4 text and tests; main still at release 0.5 with a failed harness run.
+**Paper, what to write:** §0-§4 is about 16,400 words on develop (§4 10,900), roughly 33 pages against the 45-page Final bar; add about 6,000 words, mostly in §4 and §1; `main` still lacks everything merged to develop since release 0.5 (§3 Orbit example, §5-§7 updates, Tables 10 and 12); open PR #151 releases it; §5 describes the SonarX load but not the cross-check (#136) or the user-test result (#122); add both, plus the objective status of Table 12; §6 line "3.2 is unchanged" still sits beside the four finished sessions; reword it so the schedule and Table 12 agree; §7 now gives a git blame fraction per artifact and the check that caught draft errors; add which parts the team rewrote by hand; §4 now says the SonarX false-alarm count (#123) was never run because access ended; make §5 and Table 12 say the same.
+
+**Merge first** (it doesn't count until it's in `develop` or `main`): PR #151 - release 0.6, develop to main (paper, specs, SonarX check and tests); open, closes #150; branch 93-cpsc491-timeline: 1 commit not in develop; §6 already merged, so delete or merge; branch release/0.6: 1 commit not in develop, behind PR #151.
 
 **To do in Sprint 4:**
 
-1. Merge PRs #148 and #149 and settle #123 and #120 before your presentation (Thu Dec 10); add the outcome to §4 and §5.
-2. Write a test in `prototype/tests/` for each acceptance criterion of Objectives 2.2, 2.3 and 3.1, and fix the Harmony and Ronin replay misses (#97).
-3. Release develop to main by one PR at the end of Sprint 4 (Wed Dec 9) and confirm the Repository harness passes on `main`.
-4. For the Final paper (Sun Dec 20) grow §0-§4 toward 45 pages (mostly §4), add the #122 and #136 results to §5 and reword the §6 line on 3.2.
-5. Add the SonarX data section the README points to (`--sonarx` run step, share window) and delete `93-cpsc491-timeline`.
+1. Merge release PR #151 into `main` and confirm the Repository harness passes on `main`, before your presentation (Thu Dec 10).
+2. Link #150 in §4 of `proposal.md`, and make §5 and Table 12 say, like §4 now does, that the SonarX false-alarm count (#123) was not run.
+3. Write a test in `prototype/tests/` for each acceptance criterion of Objectives 2.2, 2.3 and 3.1, and fix the Harmony and Ronin replay misses (#97), before your presentation (Thu Dec 10).
+4. For the Final paper (Dec 20) grow §0-§4 toward 45 pages (mostly §4), add the #122 and #136 results to §5 and reword the §6 line on 3.2.
+5. Add the SonarX data section the README points to (`--sonarx` run step, share window) and delete `93-cpsc491-timeline` and `release/0.6` after the merge.
 
 [↑ Back to all groups](#groups)
 
