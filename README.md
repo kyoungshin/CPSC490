@@ -2,6 +2,10 @@
 
 **Fall 2026 · Prof. Kyoung Shin · Department of Computer Science, CSUF**
 
+> **Fall 2026 showcase: <https://kyoungshin.github.io/CPSC490/2026-fall/>**
+> — what twenty teams built in one semester: a 5-minute intro film, every
+> project in two sentences, and highlights from each team's presentation.
+
 Author: **Kyoung Shin** · <kshin@fullerton.edu> · © 2026 — original course
 work, **all rights reserved** ([`LICENSE`](LICENSE)). Enrolled CPSC 490/491
 students may copy and build on this for their coursework; any other use,
@@ -12,8 +16,6 @@ Instructors: see [`FOR_INSTRUCTORS.md`](FOR_INSTRUCTORS.md).
 · **Field Guide: <https://kyoungshin.github.io/CPSC490/aidlc/AIDLC-Field-Guide.html>**
 · **Start here: [`QUICKSTART.md`](QUICKSTART.md)**
 · **New to git? [First Steps](https://kyoungshin.github.io/CPSC490/first-steps.html)** — HW#4/HW#5 to the Sprint Board, every command listed
-· **What past teams built: [Fall 2026 showcase](https://kyoungshin.github.io/CPSC490/2026-fall/)** — twenty projects, an intro film, presentation highlights
-
 > **This repository is itself the example.** It is laid out exactly the way
 > your group repository should be — the folders, the issue templates, the
 > labels, the `Sprint 1`–`Sprint 4` milestones, the sample issues, the
