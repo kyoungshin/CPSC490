@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPSC 490 Fall 2026 Showcase | CSUF Computer Science</title>
+<meta name="description" content="Nineteen senior teams, eight industry-sponsored projects, one semester. See what CPSC 490 students at Cal State Fullerton proposed, prototyped and presented in Fall 2026.">
+<link rel="canonical" href="https://kyoungshin.github.io/CPSC490/2026-Fall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CSUF Computer Science">
+<meta property="og:url" content="https://kyoungshin.github.io/CPSC490/2026-Fall/">
+<meta property="og:title" content="CPSC 490 Fall 2026 Showcase">
+<meta property="og:description" content="Nineteen senior teams, eight industry-sponsored projects, one semester. See what CPSC 490 students at Cal State Fullerton proposed, prototyped and presented.">
+<meta property="og:image" content="https://kyoungshin.github.io/CPSC490/2026-Fall/assets/share-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CPSC 490 Fall 2026 at Cal State Fullerton. Nineteen teams. One semester. Real problems.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CPSC 490 Fall 2026 Showcase">
+<meta name="twitter:description" content="Nineteen senior teams, eight industry-sponsored projects, one semester at Cal State Fullerton.">
+<meta name="twitter:image" content="https://kyoungshin.github.io/CPSC490/2026-Fall/assets/share-card.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071a33'/%3E%3Ctext x='32' y='43' font-family='Segoe UI,Arial,sans-serif' font-size='27' font-weight='800' text-anchor='middle' fill='%23ff7900'%3E490%3C/text%3E%3C/svg%3E">
+<style>
+:root { --navy:#071a33; --navy2:#0d2a52; --ink:#14213a; --muted:#5b6880; --line:#e3e8f0; --bg:#f6f8fb;
+  --orange:#ff7900; --cyan:#35c6e8; --card:#ffffff; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; }
+a { color:inherit; }
+.wrap { max-width:1160px; margin:0 auto; padding:0 20px; }
+header.hero { background:radial-gradient(1200px 600px at 80% -10%, #1b4a8a 0%, transparent 60%), linear-gradient(160deg, var(--navy) 0%, var(--navy2) 100%); color:#fff; padding:56px 0 64px; }
+.eyebrow { letter-spacing:.18em; text-transform:uppercase; font-size:13px; font-weight:600; color:var(--cyan); }
+h1 { font-size:clamp(34px, 6vw, 64px); line-height:1.05; margin:14px 0 16px; font-weight:800; letter-spacing:-.02em; text-wrap:balance; }
+h1 em { font-style:normal; color:var(--orange); }
+.lede { font-size:clamp(17px, 2.2vw, 21px); color:#cfdcf2; max-width:720px; margin:0 0 28px; }
+.film { border-radius:14px; overflow:hidden; box-shadow:0 30px 80px rgba(0,0,0,.45); background:#000; aspect-ratio:16/9; }
+.film video { width:100%; height:100%; display:block; }
+.stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; margin-top:28px; }
+.stat { border:1px solid rgba(255,255,255,.16); border-radius:12px; padding:14px 16px; background:rgba(255,255,255,.04); }
+.stat b { display:block; font-size:clamp(26px, 4vw, 40px); line-height:1; font-weight:800; font-variant-numeric:tabular-nums; }
+.stat span { color:#b9c8e2; font-size:14px; }
+section { padding:56px 0; }
+h2 { font-size:clamp(26px, 3.6vw, 38px); line-height:1.15; margin:0 0 10px; letter-spacing:-.01em; text-wrap:balance; }
+.sub { color:var(--muted); max-width:760px; margin:0 0 28px; }
+.sponsors { display:grid; grid-template-columns:repeat(2, 1fr); gap:16px; }
+.sponsor { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; }
+.sponsor .logo { height:84px; display:flex; align-items:center; justify-content:center; border-radius:10px; margin-bottom:14px; }
+.sponsor .logo img { max-height:64px; max-width:78%; }
+.sponsor p { margin:0; color:var(--muted); font-size:15px; }
+.how { display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; counter-reset:step; }
+.step { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; position:relative; }
+.step::before { counter-increment:step; content:counter(step); display:inline-grid; place-items:center; width:32px; height:32px; border-radius:50%; background:var(--navy); color:#fff; font-weight:700; margin-bottom:12px; }
+.step h3 { margin:0 0 6px; font-size:18px; }
+.step p { margin:0; color:var(--muted); font-size:15px; }
+.filters { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; }
+.filters button { font:inherit; font-size:14px; font-weight:600; padding:8px 14px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; }
+.filters button[aria-pressed="true"] { background:var(--navy); color:#fff; border-color:var(--navy); }
+.filters button:focus-visible, summary:focus-visible { outline:3px solid var(--cyan); outline-offset:2px; }
+.grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:20px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+.card[hidden] { display:none; }
+.media { aspect-ratio:16/9; background:#0b1628; }
+.media video { width:100%; height:100%; display:block; background:#0b1628; }
+.soon { height:100%; display:grid; place-items:center; color:#8fa3c4; font-size:15px; }
+.body { padding:18px 20px 20px; }
+.meta { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px; }
+.tag { font-size:12px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; padding:4px 10px; border-radius:999px; }
+.tag-rtx { background:#fde8ea; color:#a3121f; }
+.tag-sonarx { background:#e6f0ff; color:#14438f; }
+.tag-idea { background:#e8f6ee; color:#176b3a; }
+.len { color:var(--muted); font-size:13px; white-space:nowrap; }
+.card h3 { margin:0 0 6px; font-size:20px; line-height:1.25; text-wrap:balance; }
+.one { margin:0 0 10px; font-size:15.5px; line-height:1.5; }
+summary { cursor:pointer; font-weight:600; color:#14438f; }
+.morep { margin:12px 0 0; font-size:14px; }
+.more { font-weight:600; }
+.soon-link { color:var(--muted); font-weight:400; }
+.abstract p { margin:10px 0 0; font-size:15px; }
+.abstract .src { color:var(--muted); font-size:13px; }
+.next { background:var(--navy); color:#fff; }
+.next .sub { color:#cfdcf2; }
+.next a.btn { display:inline-block; margin:6px 10px 0 0; padding:12px 18px; border-radius:10px; background:var(--orange); color:#1a1000; font-weight:700; text-decoration:none; }
+.next a.btn.alt { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.4); }
+footer { padding:28px 0 48px; color:var(--muted); font-size:14px; }
+@media (max-width:900px) { .how { grid-template-columns:repeat(2, 1fr); } .sponsors { grid-template-columns:1fr; } }
+@media (max-width:700px) { .grid { grid-template-columns:1fr; } .stats { grid-template-columns:repeat(2, 1fr); } .how { grid-template-columns:1fr; } header.hero { padding:36px 0 44px; } section { padding:40px 0; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">CPSC 490 &middot; Fall 2026 &middot; Cal State Fullerton</div>
+    <h1>Nineteen teams. One semester. <em>Real problems.</em></h1>
+    <p class="lede">CPSC 490 is the first half of the Computer Science capstone. Teams take a problem, many of them from industry sponsors, and turn it into a written proposal, a running prototype and a presentation. This is what the Fall 2026 class made.</p>
+    <div class="film"><video controls preload="metadata" playsinline poster="assets/intro-poster.jpg"><source src="videos/intro.mp4" type="video/mp4"></video></div>
+    <div class="stats">
+      <div class="stat"><b>19</b><span>teams</span></div>
+      <div class="stat"><b>8</b><span>sponsored projects</span></div>
+      <div class="stat"><b>2</b><span>industry sponsors</span></div>
+      <div class="stat"><b>4</b><span>sprints, each ending in a demo</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="sponsors">
+  <div class="wrap">
+    <h2>Problems from industry</h2>
+    <p class="sub">Two companies brought eight projects to the class and gave each team an engineer as a mentor for the whole year.</p>
+    <div class="sponsors"><div class="sponsor"><div class="logo"><img src="assets/rtx.svg" alt="RTX"></div><p>Aerospace and defense. Four projects in signal processing and AI for radio.</p></div><div class="sponsor"><div class="logo"><img src="assets/sonarx.svg" alt="SonarX"></div><p>Blockchain data infrastructure. Four projects on data from more than 130 chains.</p></div></div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <h2>How the class runs</h2>
+    <p class="sub">Every team works the way an engineering team does, and every student is evaluated on their own work.</p>
+    <div class="how">
+      <div class="step"><h3>Write it down first</h3><p>Goals become epics and objectives become user stories. The proposal and the issue board stay in step all semester.</p></div>
+      <div class="step"><h3>Work in sprints</h3><p>Four two-week sprints. Every change is a pull request that closes an issue, reviewed by a teammate and checked by automated gates. Every sprint ends with a demo.</p></div>
+      <div class="step"><h3>From SDLC to AIDLC</h3><p>Four lectures on building software with AI: prompt engineering, harness and loop engineering, benchmarks and quality. The assistant drafts, the student verifies, a teammate approves, and every team discloses how AI was used.</p></div>
+      <div class="step"><h3>Present and defend</h3><p>In December each team presents its design and prototype live and takes questions. CPSC 491 in spring turns the proposal into a finished product.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="padding-top:0">
+  <div class="wrap">
+    <h2>The Fall 2026 projects</h2>
+    <p class="sub">Each card has highlights from the team's December presentation and a short summary of its proposal.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All 19</button>
+      <button type="button" data-f="rtx" aria-pressed="false">RTX</button>
+      <button type="button" data-f="sonarx" aria-pressed="false">SonarX</button>
+      <button type="button" data-f="idea" aria-pressed="false">Student ideas</button>
+    </div>
+    <div class="grid">
+<article class="card" data-kind="rtx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g12.jpg"><source src="videos/g12.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-rtx">RTX &middot; RTX-1</span><span class="len">2:47 highlights</span></div>
+    <h3>Explainable 6G Waveform Classification</h3>
+    <p class="one">A future receiver may meet a signal without knowing how it was formed. This application identifies simulated 6G waveforms under noise and fading, shows a readable explanation of each answer, and says so when the evidence is too weak to decide.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="rtx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g19.jpg"><source src="videos/g19.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-rtx">RTX &middot; RTX-2</span><span class="len">2:09 highlights</span></div>
+    <h3>Radar over WiFi</h3>
+    <p class="one">Can ordinary Wi-Fi hardware detect a small drone? This project records how moving objects disturb Wi-Fi signals across several receivers and measures how well those patterns reveal a drone, its position and its movement.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="rtx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g03.jpg"><source src="videos/g03.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-rtx">RTX &middot; RTX-3</span><span class="len">2:45 highlights</span></div>
+    <h3>Three AIs and Literate Programming</h3>
+    <p class="one">Turning a handwritten equation into tested, documented software takes many manual steps, each a chance for error. Three AIs share the work: one reads the handwriting, one writes the code as its own documentation, and one generates data to test whether the result is correct.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="rtx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g02.jpg"><source src="videos/g02.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-rtx">RTX &middot; RTX-4</span><span class="len">2:35 highlights</span></div>
+    <h3>Distributed Signal Capture for Multi-Node Analysis</h3>
+    <p class="one">Cameras, smart glasses and other recording devices are all around us, and most people cannot tell. Small ESP32 scanners capture nearby Wi-Fi and Bluetooth signals, a server fingerprints the devices, and a live dashboard shows which ones are present and roughly where.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="sonarx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g04.jpg"><source src="videos/g04.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-sonarx">SonarX &middot; SNX-1</span><span class="len">2:32 highlights</span></div>
+    <h3>Polygon Prediction Market PNL and Trader Profitability Analytics</h3>
+    <p class="one">Every Polymarket trade is public, but the raw records do not say who actually made money. This tool computes each wallet&#x27;s realized and unrealized profit and loss on SonarX&#x27;s Polygon data, checks it against public trackers, and ranks traders on a dashboard that shows what sets the best apart.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="sonarx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g10.jpg"><source src="videos/g10.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-sonarx">SonarX &middot; SNX-2</span><span class="len">2:27 highlights</span></div>
+    <h3>On-Chain Stablecoin Flow and Wash Trading Detection</h3>
+    <p class="one">Stablecoin transfers are public on the blockchain, which makes wash trading visible to anyone who knows where to look. The system graphs how money moves between wallets, flags circular and repeated transfers, and shows the user why each wallet was flagged.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="sonarx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g16.jpg"><source src="videos/g16.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-sonarx">SonarX &middot; SNX-3</span><span class="len">2:28 highlights</span></div>
+    <h3>BridgeWatch: Real-Time Detection of Cross-Chain Bridge Exploits</h3>
+    <p class="one">Crypto bridges hold hundreds of millions of dollars in a single vault, and hackers know it. BridgeWatch learns how much normally leaves each vault at each hour, raises an alarm when withdrawals jump far above normal, and is tested by replaying real past hacks on SonarX&#x27;s data.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="sonarx">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g01.jpg"><source src="videos/g01.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-sonarx">SonarX &middot; SNX-4</span><span class="len">2:45 highlights</span></div>
+    <h3>Hyperliquid Order Book Reconstruction and Algorithmic Strategy Backtesting</h3>
+    <p class="one">Hyperliquid records every order on its own blockchain, but a naive replay of that data rebuilds the wrong order book. This pipeline cleans SonarX&#x27;s data, reconstructs the book block by block, and lets a trading strategy be backtested only on the days whose rebuilt book passes a validation gate.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g13.jpg"><source src="videos/g13.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:35 highlights</span></div>
+    <h3>A.M.I.Y.A.</h3>
+    <p class="one">A Windows desktop app that keeps a student&#x27;s assignments, deadlines and reminders in one local workspace. Based on how hard an assignment is, it suggests an earlier target date to finish, without ever changing the real deadline.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g15.jpg"><source src="videos/g15.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:44 highlights</span></div>
+    <h3>Constrained Hardware/ECS architecture Game Engine</h3>
+    <p class="one">Modern game engines ask for more than old hardware can give. This low-level engine is built on an Entity Component System and an older graphics API, and aims to simulate thousands of entities on a decade-old computer.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g14.jpg"><source src="videos/g14.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:27 highlights</span></div>
+    <h3>Cyber Sandbox</h3>
+    <p class="one">Cybersecurity students get little safe, repeatable hands-on practice. This sandbox simulates a desktop under a malware attack for them to investigate, contain and recover; an LLM generates a new scenario each time, and every scenario is validated before it runs.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g06.jpg"><source src="videos/g06.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:28 highlights</span></div>
+    <h3>GapWise: An LLM Study Assistant with Adaptive Weak-Spot Tracking</h3>
+    <p class="one">Most students review every topic equally the night before an exam. GapWise writes practice questions from a student&#x27;s own notes, records which concepts they miss, and uses that to decide what to quiz and explain next.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g20.jpg"><source src="videos/g20.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:30 highlights</span></div>
+    <h3>Insomnia</h3>
+    <p class="one">A first-person horror maze game in Unreal Engine. The player searches a dark maze for the way out while monsters with different behaviors hunt them, and the fear comes from sound, lighting and not knowing what is around the next corner.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g08.jpg"><source src="videos/g08.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:29 highlights</span></div>
+    <h3>Interactive Crime Map and Database</h3>
+    <p class="one">Public crime data exists, but each agency publishes it differently and little of it is easy to picture. This application gathers reported incidents into one database and shows them on an interactive map, with search, filters and statistics for any chosen area.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g11.jpg"><source src="videos/g11.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:26 highlights</span></div>
+    <h3>Marathon Tracker App</h3>
+    <p class="one">Detailed running analysis usually needs special equipment. This mobile app records a runner&#x27;s route and time with the phone&#x27;s GPS and compares them with public marathon data, using machine learning to analyze performance.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g18.jpg"><source src="videos/g18.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:27 highlights</span></div>
+    <h3>Project Rogue</h3>
+    <p class="one">A 2D action roguelite platformer in Unity. Three starting classes, replaceable weapons, skills and branching routes are combined to test whether every run can feel different without locking the player into one build.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g17.jpg"><source src="videos/g17.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:28 highlights</span></div>
+    <h3>SonicScape</h3>
+    <p class="one">Most music apps look and work the same. SonicScape turns discovery into exploration: genres, artists and songs become star systems and planets to travel through, and the app learns from what the listener likes and skips.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g09.jpg"><source src="videos/g09.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:43 highlights</span></div>
+    <h3>Vehicle Maintenance Logger</h3>
+    <p class="one">Owner&#x27;s manuals are long, and service receipts pile up over the years. The logger takes a vehicle&#x27;s make, model, year and service history, keeps the records in order, and recommends what to service next, with mileage tracking and reminders.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+<article class="card" data-kind="idea">
+  <div class="media"><video controls preload="none" playsinline poster="posters/g05.jpg"><source src="videos/g05.mp4" type="video/mp4"></video></div>
+  <div class="body">
+    <div class="meta"><span class="tag tag-idea">Student idea</span><span class="len">2:44 highlights</span></div>
+    <h3>WILS: Whale Identification/Location System</h3>
+    <p class="one">Drones and tags disturb the whales that researchers want to study. WILS only listens: an array of hydrophones locates a whale from the timing of its call, and a deep learning model identifies the species, so scientists can track whales and ships can steer around them.</p>
+    <p class="morep"><span class="more soon-link">Full proposal: link coming after the semester ends</span></p>
+  </div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap">
+    <h2>Taking CPSC 490 next?</h2>
+    <p class="sub">Come with an idea, or pick a sponsored project in the first weeks. You will leave with a plan, a prototype and a team.</p>
+    <a class="btn" href="https://github.com/kyoungshin/CPSC490">See the course repository</a>
+    <a class="btn alt" href="https://kyoungshin.github.io/CPSC490/first-steps.html">First steps guide</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Student names are left out of this page and its videos. Sponsor names and logos are used with the sponsors' permission. Course by Kyoung Shin, Department of Computer Science, California State University, Fullerton.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.filters button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('.filters button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    var f = b.dataset.f;
+    document.querySelectorAll('.card').forEach(function (c) { c.hidden = !(f === 'all' || c.dataset.kind === f); });
+  });
+});
+// One video at a time.
+document.addEventListener('play', function (ev) {
+  document.querySelectorAll('video').forEach(function (v) { if (v !== ev.target) v.pause(); });
+}, true);
+</script>
+</body>
+</html>

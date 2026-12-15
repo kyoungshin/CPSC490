@@ -1,0 +1,8 @@
+# Fall 2026 semester folder: the showcase page, its videos, and the
+# semester's reference pages. Course-only: nothing in here is copied into a
+# team repository (the QUICKSTART copy uses `git archive`, which honors
+# export-ignore). A .gitignore would not do this: ignored files are never
+# committed, so GitHub Pages could not serve the videos.
+* export-ignore
+*.mp4 binary
+*.jpg binary

@@ -4,6 +4,11 @@
 # docs/sponsored-projects.md previously broke team CI via a dangling relative
 # link (gate G4); docs/repo-readiness.md is the all-teams status page and is
 # rewritten by the instructor's daily sweep.
+# Since 2026-12-15 the semester-specific pages live in docs/<year>-<term>/
+# (the Fall 2026 showcase page, repo-readiness, sponsored-projects,
+# sprint-schedule). The stubs left at the old paths only point there.
+docs/2026-fall export-ignore
+docs/index.html export-ignore
 docs/repo-readiness.md export-ignore
 docs/sponsored-projects.md export-ignore
 docs/sprint-schedule.md export-ignore
