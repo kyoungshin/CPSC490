@@ -2,7 +2,7 @@
 
 **Fall 2026 · Prof. Kyoung Shin · Department of Computer Science, CSUF**
 
-> **Fall 2026 showcase: <https://kyoungshin.github.io/CPSC490/2026-fall/>**
+> **Fall 2026 showcase: <https://kyoungshin.github.io/CPSC490/2026-Fall/>**
 > — what twenty teams built in one semester: a 5-minute intro film, every
 > project in two sentences, and highlights from each team's presentation.
 
@@ -495,7 +495,7 @@ Four 2-week sprints between the proposal submission and the Preview Paper
 
 **Sprints are per group and staggered.** Each sprint is **14 days**: it
 starts on your group's sprint meeting and ends the day before your next one
-([meeting schedule](https://github.com/kyoungshin/CPSC490/blob/main/docs/2026-fall/sprint-schedule.md)). Your repository's `Sprint 1`–`Sprint 4`
+([meeting schedule](https://github.com/kyoungshin/CPSC490/blob/main/docs/2026-Fall/sprint-schedule.md)). Your repository's `Sprint 1`–`Sprint 4`
 milestones carry your group's dates.
 
 | Groups | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
@@ -732,7 +732,7 @@ Eight projects from two companies — RTX and SonarX —
 are on offer this year, each with a named industry mentor who is your team's
 technical contact for both semesters.
 
-**→ [Sponsored projects: titles, summaries, and mentors](https://github.com/kyoungshin/CPSC490/blob/main/docs/2026-fall/sponsored-projects.md)**
+**→ [Sponsored projects: titles, summaries, and mentors](https://github.com/kyoungshin/CPSC490/blob/main/docs/2026-Fall/sponsored-projects.md)**
 
 That page carries a condensed summary of every project (`EL-1`, `RTX-1`…
 `SNX-4`), the mentor and contact address for each company, what each sponsor

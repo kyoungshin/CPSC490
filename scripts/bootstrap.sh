@@ -85,7 +85,7 @@ add_milestone() {  # title, last day of the sprint (YYYY-MM-DD), description
 }
 # Sprints are per group and staggered: 14 days each, starting at the group's
 # sprint meeting and ending the day before the next one
-# (docs/2026-fall/sprint-schedule.md in the course repo). Homework due dates are the class schedule - not these.
+# (docs/2026-Fall/sprint-schedule.md in the course repo). Homework due dates are the class schedule - not these.
 # Sprint 4 is one week longer (Thanksgiving week): it ends the day before the
 # group's presentation.
 GROUP="${1:-}"

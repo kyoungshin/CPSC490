@@ -7,7 +7,7 @@
 # Since 2026-12-15 the semester-specific pages live in docs/<year>-<term>/
 # (the Fall 2026 showcase page, repo-readiness, sponsored-projects,
 # sprint-schedule). The stubs left at the old paths only point there.
-docs/2026-fall export-ignore
+docs/2026-Fall export-ignore
 docs/index.html export-ignore
 docs/repo-readiness.md export-ignore
 docs/sponsored-projects.md export-ignore
