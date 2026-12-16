@@ -734,7 +734,7 @@ technical contact for both semesters.
 
 **→ [Sponsored projects: titles, summaries, and mentors](https://github.com/kyoungshin/CPSC490/blob/main/docs/2026-Fall/sponsored-projects.md)**
 
-That page carries a condensed summary of every project (`EL-1`, `RTX-1`…
+That page carries a condensed summary of every project (`RTX-1`…
 `SNX-4`), the mentor and contact address for each company, what each sponsor
 says success looks like, and the etiquette for emailing a mentor — one voice
 per team, the instructor copied, questions batched, and **no sponsor data in

@@ -5,7 +5,7 @@
 > team README model lives here.)
 
 **Project title:** 〈Title〉
-**Sponsor:** 〈RTX-3 / EL-1 / SNX-2 / independent〉
+**Sponsor:** 〈RTX-3 / SNX-2 / independent〉
 **Section:** 〈01 (Tue) | 05 (Thu)〉
 
 ## Team

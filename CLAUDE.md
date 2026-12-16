@@ -29,7 +29,7 @@ merely suggested; see `docs/aidlc/loop-engineering.md`.
   semester; full implementation happens in CPSC 491).
 - **Team:** Group 〈N〉 〈name〉 — members in `README.md`.
 - **Project:** 〈one or two sentences a stranger understands〉
-- **Sponsor:** 〈RTX-3 / EL-1 / SNX-n / independent〉
+- **Sponsor:** 〈RTX-3 / SNX-n / independent〉
 - **Source of truth:** `proposal/proposal.md`. Specs in `docs/specs/`,
   designs in `docs/design/`, proof-of-concept code in `prototype/`.
 - **Stack (prototype):** 〈languages, frameworks, services〉

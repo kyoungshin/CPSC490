@@ -3,7 +3,7 @@
 **Department of Computer Science**
 **CPSC 490 Undergraduate Seminar in Computer Science — Proposal for Capstone Project**
 
-**Group 〈N〉 — 〈Group Name〉** · Sponsor: 〈RTX-3 / EL-1 / SNX-n / independent〉
+**Group 〈N〉 — 〈Group Name〉** · Sponsor: 〈RTX-3 / SNX-n / independent〉
 Authors: 〈Last, First (GitHub username)〉, 〈…〉
 Repository: 〈https://github.com/OWNER/REPO〉
 Date: 〈YYYY-MM-DD〉

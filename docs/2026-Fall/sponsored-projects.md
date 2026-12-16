@@ -1,12 +1,12 @@
 # Sponsored projects — CPSC 490 / 491, 2026–2027
 
-Three companies proposed the nine projects below for this year's capstone.
+Two companies proposed the eight projects below for this year's capstone.
 Each one has an **industry mentor** who is your team's technical contact at
 the sponsor for the whole year — the proposal semester (CPSC 490) and the
 implementation semester (CPSC 491).
 
 Every summary here is condensed from the sponsor's own written proposal, and
-the project codes (`EL-1`, `RTX-1` … `SNX-4`) are the ones used on the
+the project codes (`RTX-1` … `SNX-4`) are the ones used on the
 Canvas **Sponsored Projects** page and on the HW #3 preference form. The
 full sponsor documents and slide decks are in Canvas under *Pages →
 Sponsored Projects*; read your project's original before you write
