@@ -1,5 +1,11 @@
 # CPSC 490 — Group Repository Setup Guide
 
+> **This is the record of a finished term (Fall 2026).** The guide below is
+> kept as it was taught; its dates and "this semester" refer to Fall 2026.
+> It is tagged [`fall-2026`](https://github.com/kyoungshin/CPSC490/tree/fall-2026).
+> The projects continue in Spring 2027 in
+> [CPSC 491](https://github.com/kyoungshin/CPSC491).
+
 **Fall 2026 · Prof. Kyoung Shin · Department of Computer Science, CSUF**
 
 > **Fall 2026 showcase: <https://kyoungshin.github.io/CPSC490/2026-Fall/>**
