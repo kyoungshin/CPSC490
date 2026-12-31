@@ -20,6 +20,7 @@ Instructors: see [`FOR_INSTRUCTORS.md`](FOR_INSTRUCTORS.md).
 
 **Project board (live example): <https://github.com/users/kyoungshin/projects/1>**
 · **Field Guide: <https://kyoungshin.github.io/CPSC490/aidlc/AIDLC-Field-Guide.html>**
+· **Curriculum evaluation of CPSC 490 and 491 (Dec 2026): <https://kyoungshin.github.io/CPSC490/evaluation/CPSC490-491-evaluation.html>**
 · **Start here: [`QUICKSTART.md`](QUICKSTART.md)**
 · **New to git? [First Steps](https://kyoungshin.github.io/CPSC490/first-steps.html)** — HW#4/HW#5 to the Sprint Board, every command listed
 
