@@ -116,9 +116,10 @@ two-course sequence, CPSC 490 and CPSC 491:
 <https://kyoungshin.github.io/CPSC490/evaluation/CPSC490-491-evaluation.html>
 (the same report is in the CPSC 491 repository:
 <https://kyoungshin.github.io/CPSC491/evaluation/CPSC490-491-evaluation.html>).
-It reviews the public course materials only. Its own footer says what it did
-not inspect (grading materials, team repositories, classroom teaching,
-student outcomes) and that its ratings are qualitative.
+It reviews the public course materials and the university's public pages. Its
+last section says what it did not inspect (confidential assessment results,
+private grading records, team repositories, live CI runs) and that its
+ratings are qualitative judgments of the design.
 
 **Program assessment (ABET).** Student learning in the capstone sequence is
 measured each term under the department's program assessment, which the
