@@ -139,6 +139,10 @@ add `# pragma: allowlist secret` on that line (the prototype's test file shows
 one). The marker is deliberate and greppable — `grep -rn "allowlist secret" .`
 lists every exemption, so a reviewer can audit them. Never use it to silence
 a real credential.
+**This gate is a net, not the wall.** It knows a handful of key shapes.
+`scripts/bootstrap.sh` also turns on GitHub's secret scanning with push
+protection and Dependabot alerts, which are free in a public repository and
+know far more. A green G5 does not mean the code is secure.
 
 ### G6 · placeholders *(warning, not a failure)*
 Reports leftover `〈…〉`, `TODO`, `FIXME`, lorem ipsum outside template files.

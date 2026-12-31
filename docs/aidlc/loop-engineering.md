@@ -132,6 +132,12 @@ issue, the harness log — those survive. A conversation does not.
 The cheapest way to make a check pass is to weaken the check. Treat these as
 blocking, no discussion:
 
+- **Whoever writes the code does not get to quietly change what checks it.**
+  A pull request that touches a workflow, a harness script or an agent
+  instructions file (`AGENTS.md`, `CLAUDE.md`, `.github/copilot-instructions.md`),
+  or that removes a test, fails the PR check until its body has a
+  `## Gate change` section saying what changed and why. That holds for a
+  teammate and for an agent alike; the reviewer reads those files first.
 - **Tests are append-only while implementing.** If an implementation PR
   touches a test file, the PR body must say why.
 - **Any change that weakens CI is an automatic block** — deleted or skipped

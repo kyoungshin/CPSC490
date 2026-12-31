@@ -2,8 +2,9 @@
 # CPSC 490 — one-command repository setup.
 #
 # Creates everything QUICKSTART step 4 asks for: labels, Sprint 1-4
-# milestones, the develop branch, branch protection on main and develop, and
-# a project board with its Status columns.
+# milestones, the develop branch, branch protection on main and develop,
+# GitHub's security features (Dependabot alerts, secret scanning, push
+# protection), and a project board with its Status columns.
 #
 # Run it ONCE, from inside your own repository:
 #
@@ -156,6 +157,24 @@ protect() {
 }
 protect "$DEFAULT_BRANCH"
 gh api "repos/$REPO/branches/develop" >/dev/null 2>&1 && protect develop
+
+# ---------------------------------------------------------------- security
+# The harness gate G5 knows a handful of key shapes. GitHub's own scanners
+# know hundreds, and stop a push that contains one. Both are free in a
+# public repository.
+step "Turning on GitHub's security features"
+gh api -X PUT "repos/$REPO/vulnerability-alerts" >/dev/null 2>&1 \
+  && ok "Dependabot alerts (known vulnerabilities in your dependencies)" \
+  || warn "could not turn on Dependabot alerts - Settings -> Advanced Security"
+SEC_JSON=$(mktemp)
+cat > "$SEC_JSON" <<'JSON'
+{"security_and_analysis": {
+  "secret_scanning": {"status": "enabled"},
+  "secret_scanning_push_protection": {"status": "enabled"}}}
+JSON
+gh api -X PATCH "repos/$REPO" --input "$SEC_JSON" >/dev/null 2>&1 \
+  && ok "secret scanning and push protection" \
+  || warn "could not turn on secret scanning - it is free only in a PUBLIC repository (Settings -> Advanced Security)"
 
 # ---------------------------------------------------------------- board
 step "Creating the project board"
