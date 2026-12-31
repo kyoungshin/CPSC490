@@ -137,6 +137,11 @@ reviewed, green code can ever ship.
 - ✅ Require branches to be up to date before merging
 - ✅ Require conversation resolution before merging
 - ❌ Do **not** allow force pushes or deletions
+- ❌ **No bypass.** In a ruleset, leave the *Bypass list* empty; in classic
+  branch protection, tick *Do not allow bypassing the above settings*
+  (`bootstrap.sh` sets `enforce_admins: true`). The leader owns the
+  repository and is its admin: without this, the gate would hold for
+  everyone except the one person who can turn it off
 
 Everything above is deliberate: it is what makes "human in the loop"
 structural instead of a promise. An AI can write the whole change — but it

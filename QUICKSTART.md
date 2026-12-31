@@ -125,6 +125,8 @@ for `develop`:
 - Require status checks: `Repository harness`, `Prototype build & tests`, `PR links an issue and discloses AI use`
 - Require branches to be up to date before merging
 - Block force pushes
+- **Bypass list:** leave it empty, so the leader's pull requests pass the
+  same gate as everyone else's
 
 **Labels** — Issues → Labels → New label. Add these 15 (GitHub pre-creates a
 few of its own such as `documentation` and `question`, so your total will be

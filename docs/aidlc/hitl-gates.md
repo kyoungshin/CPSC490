@@ -199,7 +199,11 @@ disagree is what they stop.
 - **pr-discipline** — your PR body must link a story (`Closes #12`),
   disclose AI use, keep no template placeholders, and state what you
   verified. *Catches unverified claims* — the one thing reviewers cannot
-  reconstruct later.
+  reconstruct later. It reads the body the way a reviewer does
+  (`.github/scripts/check_pr_body.py`): a `Closes #12` inside a code block
+  or a quote is not a link, and an "AI use" heading with unanswered lines
+  under it is not a disclosure. Run it on your draft before you open the
+  pull request.
 
 **Read the failure, not the vibe.** A red harness names the file and the
 line. Pasting the red log back into the LLM is fine — but you decide whether
