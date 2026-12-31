@@ -102,10 +102,16 @@ repository, run this from inside it, on an up-to-date `develop`:
 
 ```bash
 git switch develop && git pull
-curl -fsSL https://raw.githubusercontent.com/kyoungshin/CPSC490/main/scripts/update-course-files.sh | bash
+bash scripts/update-course-files.sh
 ```
 
-(After the first run the script is in your repository too:
+(The script came with the scaffold copy. If your repository does not have it,
+download it from
+<https://raw.githubusercontent.com/kyoungshin/CPSC490/main/scripts/update-course-files.sh>
+to a folder outside your repository, **read it**, then run it from inside
+your repository. Never pipe a download straight into `bash`: you would be
+running code that nobody on your team has read. Later updates use the same
+command:
 `bash scripts/update-course-files.sh`.)
 
 It updates every course file you have **not** edited and adds new ones. It
