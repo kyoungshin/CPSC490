@@ -21,6 +21,7 @@ Closes #<story>
 - [ ] I read every line of the change and can explain it
 - [ ] Harness run locally and green (`python .github/scripts/check_repo.py`)
 - [ ] No existing test was weakened, skipped, or deleted (if one was, explained above)
+- [ ] If this changes the gate itself (`.github/workflows/`, `.github/scripts/`, an agent instructions file) or removes a test: a `## Gate change` section above says what changed and why (the PR check asks for it)
 - [ ] No unrelated changes bundled in
 - [ ] AI-assisted commits carry an `Assisted-by:` trailer
 - [ ] Reviewed by a teammate who is not the author

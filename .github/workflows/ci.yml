@@ -151,4 +151,12 @@ jobs:
       - name: Check PR body
         env:
           BODY: ${{ github.event.pull_request.body }}
-        run: python3 .github/scripts/check_pr_body.py
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        # The changed files go to the script too: a pull request that changes
+        # the gate itself (workflows, harness scripts, agent instructions) or
+        # removes a test must say so in a "Gate change" section.
+        run: |
+          CHANGED_FILES="$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate --jq '.[] | "\(.status)\t\(.filename)"')"
+          export CHANGED_FILES
+          python3 .github/scripts/check_pr_body.py
