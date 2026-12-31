@@ -569,6 +569,17 @@ at the rule everyone agreed to.
 - Points planned vs. completed per sprint = your velocity; I look at the
   trend, not the absolute number.
 
+### Sprint Review Q&A
+
+Each sprint meeting includes an instructor-led Q&A session to assess
+students’ understanding of their individual contributions, engineering
+decisions, and verification of AI-assisted work. Students are expected to
+independently explain and defend their work without relying on AI assistance
+during the discussion.
+
+The Q&A is part of the existing sprint review process and introduces no
+additional grading points.
+
 ---
 
 ## 7. Working with an LLM: AIDLC, human-in-the-loop
