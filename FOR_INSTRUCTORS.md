@@ -109,6 +109,44 @@ plain Python with no dependencies, so it runs on any runner.
 - The two numbers worth tracking per team are **iterations-to-green per PR**
   and **harness rules added per week** (`docs/aidlc/loop-engineering.md` §8).
 
+## Evaluation and program assessment
+
+**Curriculum evaluation (December 31, 2026).** A written evaluation of the
+two-course sequence, CPSC 490 and CPSC 491:
+<https://kyoungshin.github.io/CPSC490/evaluation/CPSC490-491-evaluation.html>
+(the same report is in the CPSC 491 repository:
+<https://kyoungshin.github.io/CPSC491/evaluation/CPSC490-491-evaluation.html>).
+It reviews the public course materials only. Its own footer says what it did
+not inspect (grading materials, team repositories, classroom teaching,
+student outcomes) and that its ratings are qualitative.
+
+**Program assessment (ABET).** Student learning in the capstone sequence is
+measured each term under the department's program assessment, which the
+program reports for ABET accreditation. Each course is assigned Performance
+Indicators. For each indicator the instructor rates every student's work as
+*Unsatisfactory*, *Developing* or *Satisfactory* against the department's
+rubric for that indicator, separately from the course grade. The results go
+to the department and are not published here; this section says only what is
+measured.
+
+| Course | Indicator | What is measured | Measured on |
+|---|---|---|---|
+| CPSC 490 | PROC | Demonstrate knowledge of a formalized software engineering process (e.g. Agile, spiral, waterfall) | the four sprints on the team repository, for each student |
+| CPSC 490 | RESPEC | Translate an informal description of a problem into a precise requirements statement and develop specifications for a software system based on requirements | the Final Project Proposal: problem statements, goals and objectives, requirements and specifications |
+| CPSC 490 | SURV | Survey an area of interest, identify the key issues and problems of the selected area through review of academic literature, and provide potential solutions to the issues and problems | the Final Project Proposal: introduction, related work, problem statements, references |
+| CPSC 490 | WRITE | Write a clear document which meets the needs of the intended reader(s) | the Final Project Proposal |
+| CPSC 491 | COOP | Working as a member of a team | set with the term's assessment schedule |
+| CPSC 491 | SPEAK | Speaking: presenting the work to an audience | set with the term's assessment schedule |
+| CPSC 491 | WRITE | Write a clear document which meets the needs of the intended reader(s) | set with the term's assessment schedule |
+
+The CPSC 490 rows are the Fall 2026 indicators. The CPSC 491 rows are the
+indicators collected in Spring 2026; the Spring 2027 indicators are confirmed
+when the department posts the term's schedule.
+
+This is a measure of student learning on these indicators. It does not
+measure productivity or software quality, and it does not compare this
+curriculum with another way of teaching the course.
+
 ## Known gaps, honestly
 
 - The prototype example is Python; a Node example would serve teams that pick
