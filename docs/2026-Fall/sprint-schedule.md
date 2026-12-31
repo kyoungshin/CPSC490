@@ -208,8 +208,8 @@ through it: every group's Sprint 4 ends one week later than first scheduled
 
 Presentation-week Zoom links (sprint meetings stay in person):
 
-- **Section 01 (Tuesdays, Dec 1 & Dec 8):** https://fullerton.zoom.us/j/87975533692
-- **Section 05 (Thursdays, Dec 3 & Dec 10):** https://fullerton.zoom.us/j/82059186690
+- **Section 01 (Tuesdays, Dec 1 & Dec 8):** the link was on the section's Canvas page
+- **Section 05 (Thursdays, Dec 3 & Dec 10):** the link was on the section's Canvas page
 
 **Tuesday, December 1 — Section 01**
 - 7:00–7:30 PM: Group 01 — BGAF

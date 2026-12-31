@@ -38,14 +38,16 @@ proposal §1.
 **RTX mentor team** (updated 22 Sep 2026 — always cc <kshin@fullerton.edu>;
 per-project assignments will be confirmed with your team's match):
 
-| Mentor | Email |
-|---|---|
-| Kristopher Curry | <kristopher.curry@rtx.com> |
-| David DeTinne | <david.detienne@rtx.com> |
-| Michelle Doung | <Michelle.H.Duong@rtx.com> |
-| Cara Failer | <Cara.Failer@rtx.com> |
-| Tracy Nguyen | <Tracy.Nguyen@rtx.com> |
-| Alan Quach | <Alan.Quach@rtx.com> |
+Mentors' email addresses are not published here: ask Prof. Shin.
+
+| Mentor |
+|---|
+| Kristopher Curry |
+| David DeTinne |
+| Michelle Doung |
+| Cara Failer |
+| Tracy Nguyen |
+| Alan Quach |
 
 Aerospace and defense (Collins Aerospace, Pratt & Whitney, Raytheon). All
 four projects are signal-processing or AI-for-RF work.
@@ -95,7 +97,8 @@ usual; see [`design/DIAGRAMS.md`](../design/DIAGRAMS.md).
 
 ## SonarX
 
-**Mentor for all four projects: Erel Saul — <erel@sonarx.com>**
+**Mentor for all four projects: Erel Saul** (email address not published
+here: ask Prof. Shin)
 
 Blockchain data infrastructure, with indexed coverage of 130-plus chains.
 Every project consumes SonarX data and ends in something a user operates —
