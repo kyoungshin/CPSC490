@@ -18,11 +18,13 @@ students may copy and build on this for their coursework; any other use,
 including adoption for another course, needs written permission — just ask.
 Instructors: see [`FOR_INSTRUCTORS.md`](FOR_INSTRUCTORS.md).
 
-**Project board (live example): <https://github.com/users/kyoungshin/projects/1>**
-· **Field Guide: <https://kyoungshin.github.io/CPSC490/aidlc/AIDLC-Field-Guide.html>**
-· **Curriculum evaluation of CPSC 490 and 491 (Dec 2026): <https://kyoungshin.github.io/CPSC490/evaluation/CPSC490-491-evaluation.html>**
-· **Start here: [`QUICKSTART.md`](QUICKSTART.md)**
-· **New to git? [First Steps](https://kyoungshin.github.io/CPSC490/first-steps.html)** — HW#4/HW#5 to the Sprint Board, every command listed
+| What | Where |
+|---|---|
+| **Start here** | [`QUICKSTART.md`](QUICKSTART.md) |
+| New to git? | [First Steps](https://kyoungshin.github.io/CPSC490/first-steps.html): HW#4/HW#5 to the Sprint Board, every command listed |
+| Project board (live example) | [the example board](https://github.com/users/kyoungshin/projects/1) |
+| AIDLC Field Guide | [read in your browser](https://kyoungshin.github.io/CPSC490/aidlc/AIDLC-Field-Guide.html) |
+| Curriculum evaluation of CPSC 490 and 491 (Dec 2026) | [evaluation report](https://kyoungshin.github.io/CPSC490/evaluation/CPSC490-491-evaluation.html) |
 
 > **This repository is itself the example.** It is laid out exactly the way
 > your group repository should be — the folders, the issue templates, the

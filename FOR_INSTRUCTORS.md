@@ -129,6 +129,14 @@ rubric for that indicator, separately from the course grade. The results go
 to the department and are not published here; this section says only what is
 measured.
 
+The Bachelor of Science program in Computer Science is accredited by the
+Computing Accreditation Commission of [ABET](https://www.abet.org/). The
+program's six Student Outcomes are on the department's page,
+[ABET Accreditation and Student Outcomes](https://www.fullerton.edu/ecs/cs/about/index.html);
+the Performance Indicators and their rubrics are on the department's
+assessment site, <https://assessment.ecs.fullerton.edu/>. Those pages are the
+source: where this table and they differ, they are right.
+
 | Course | Indicator | What is measured | Measured on |
 |---|---|---|---|
 | CPSC 490 | PROC | Demonstrate knowledge of a formalized software engineering process (e.g. Agile, spiral, waterfall) | the four sprints on the team repository, for each student |
@@ -141,7 +149,8 @@ measured.
 
 The CPSC 490 rows are the Fall 2026 indicators. The CPSC 491 rows are the
 indicators collected in Spring 2026; the Spring 2027 indicators are confirmed
-when the department posts the term's schedule.
+when the department posts the term's schedule. COOP and SPEAK are described
+here in plain words; their statements are on the assessment site.
 
 This is a measure of student learning on these indicators. It does not
 measure productivity or software quality, and it does not compare this
