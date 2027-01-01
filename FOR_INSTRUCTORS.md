@@ -111,7 +111,7 @@ plain Python with no dependencies, so it runs on any runner.
 
 ## Evaluation and program assessment
 
-**Curriculum evaluation (December 31, 2026).** A written evaluation of the
+**Curriculum evaluation (January 1, 2027).** A written evaluation of the
 two-course sequence, CPSC 490 and CPSC 491:
 <https://kyoungshin.github.io/CPSC490/evaluation/CPSC490-491-evaluation.html>
 (the same report is in the CPSC 491 repository:
