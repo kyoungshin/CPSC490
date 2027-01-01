@@ -653,7 +653,10 @@ Engineering · Lecture 4 Benchmarks, Quality and ROI) and the **AIDLC Field
 Guide**, which reads in your browser here:
 **<https://kyoungshin.github.io/CPSC490/aidlc/AIDLC-Field-Guide.html>**
 (the [file in the repo](docs/aidlc/AIDLC-Field-Guide.html) is the same
-document as source).
+document as source). One in-class lab goes with Lecture 3:
+[AI failure analysis](docs/aidlc/labs/failure-analysis-lab.md), six outputs
+an assistant called done, each with a defect for your team to find and
+prove. It is not graded.
 
 ## 8. What I look at in your repository
 

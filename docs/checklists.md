@@ -53,7 +53,11 @@ service" is depth.
       build**; every arrow is a real call or data movement.
 - [ ] **D4** Entities and attributes match our actual or intended schema —
       not a generic textbook model.
-- [ ] **D5** Key decisions record the options considered and why one won.
+- [ ] **D5** Key decisions record the options considered and why one won —
+      including the **simpler** option and the fact that rules it out (our
+      number of users, a sponsor requirement). If no fact rules it out, the
+      simpler option is the design
+      ([the simplest design](aidlc/loop-engineering.md#the-simplest-design-that-meets-the-story)).
 - [ ] **D6** What is *not* designed yet is stated.
 - [ ] **D7** Figures are numbered, captioned, and referenced from the text.
 

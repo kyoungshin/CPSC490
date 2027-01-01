@@ -127,6 +127,46 @@ gate turning green.
 **Keep durable state in files, not in the chat.** The spec, the plan, the
 issue, the harness log — those survive. A conversation does not.
 
+### Choose how much to delegate
+
+Not every task should go to an assistant, and not at the same level of
+autonomy. Choosing not to use one for a task is an engineering decision. The
+useful question is not "can it do this?" but "if it gets this wrong, how
+will I find out, and what does that cost?"
+
+| Task | Sensible default | Why |
+|---|---|---|
+| Boilerplate, scaffolding, format conversion | AI-assisted | cheap to check, cheap to redo |
+| A calculation with one right answer (totals, dates, money) | ordinary code, tested | a program gives the same answer every time; a model does not |
+| Acceptance criteria | you write, AI helps find gaps | if the assistant defines "done", nothing independent is left to check against |
+| Architecture decisions | you decide | you maintain every box for the rest of the project |
+| Anything deciding who may see or change data | you decide, a second person verifies | a wrong answer is expensive and quiet |
+| Citations and facts in the proposal | you find the source | invented references look real |
+| Approving a pull request | never the AI | approval means a person now answers for it |
+
+Lecture 1's five rungs (L1 autocomplete … L5 autonomous organization) are
+not a ladder to climb. **Autonomy goes up only as far as your verification
+reaches:** if you cannot name the evidence that would show the result is
+wrong, the rung is too high for that task.
+
+### The simplest design that meets the story
+
+Assistants lean toward the sophisticated answer, because that is what most
+of their training text describes, not because your problem needs it. Ask
+what each option costs before you accept it:
+
+| Option | What you gain | What you pay |
+|---|---|---|
+| One application, one database | simple to build, run and explain | everything deploys together |
+| Several services | parts scale and deploy separately | a network between every part, and someone to run each one |
+| Serverless functions | no servers to manage | tied to one provider; harder to run locally |
+| Local-first (data on the device) | private, works offline | keeping devices in step |
+
+For every key decision in the proposal and the design documents, record the
+simpler option you did not take and the fact that rules it out (your number
+of users, a sponsor requirement). If no fact rules it out, the simpler
+option is the design. This is checklist item D5.
+
 ## 5. Don't let the check get gamed
 
 The cheapest way to make a check pass is to weaken the check. Treat these as
