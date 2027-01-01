@@ -1,0 +1,162 @@
+# CPSC 490 — CI gate (the automated half of the harness).
+#
+# Runs on every pull request into a Gitflow integration branch (develop,
+# release/*, hotfix/*, main) and on every push to develop or main. A red run
+# blocks the merge (see branch protection in docs/git-workflow.md), so this
+# is the checkpoint that catches AI output nobody verified.
+#
+# Jobs:
+#   harness       — the repository gates (.github/scripts/check_repo.py)
+#   prototype     — builds/tests prototype/ if it has anything to build
+#   pr-discipline — the PR itself links an issue and discloses AI use
+#   scaffold-copy — COURSE REPO ONLY: the tree a team gets from the
+#                   QUICKSTART copy must pass the harness on its own
+#
+# Every action is pinned to a full commit SHA, with its version in the
+# comment beside it. A tag such as @v7 can be moved to different code by
+# whoever controls the action's repository; a SHA cannot. To update one, look
+# up the commit of the new release tag on the action's Releases page and
+# change the SHA and the comment together, in a reviewed pull request.
+name: CI
+
+on:
+  pull_request:
+    branches: [main, develop, "release/**", "hotfix/**"]
+    # `edited` matters: pr-discipline reads the PR BODY from the event
+    # payload. Without it, a PR opened without `Closes #12` stays red
+    # forever — adding the line in the web UI fires no event, and a
+    # re-run replays the ORIGINAL payload with the old body. Found
+    # 2026-09-18 on four student repos.
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+
+jobs:
+  harness:
+    name: Repository harness
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Run gates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python .github/scripts/check_repo.py
+
+  # Runs only in kyoungshin/CPSC490 (skipped in every team copy). Teams copy
+  # the scaffold with `git archive`, which drops `export-ignore` files, so
+  # a relative link to a course-only page passes here and fails G4 in every
+  # fresh team repo. That shipped twice (../LICENSE on 2026-09-18,
+  # docs/sponsored-projects.md on 2026-10-01 - 4 team repos red), so the
+  # check is now automatic: export exactly what a team gets, run the harness.
+  scaffold-copy:
+    name: Scaffold copy passes the harness
+    if: github.repository == 'kyoungshin/CPSC490'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Export the team copy and run the gates on it
+        run: |
+          out="$RUNNER_TEMP/team-copy"
+          mkdir -p "$out"
+          git archive HEAD | tar -x -C "$out"
+          cd "$out" && git init -q
+          python .github/scripts/check_repo.py
+          python .github/scripts/check_pr_body.py --self-test
+
+  prototype:
+    name: Prototype build & tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # --- Node prototypes -------------------------------------------------
+      - name: Detect Node project
+        id: node
+        run: |
+          if [ -f prototype/package.json ]; then echo "found=true" >> "$GITHUB_OUTPUT";
+          else echo "found=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        if: steps.node.outputs.found == 'true'
+        with:
+          node-version: "20"
+      - name: Install and test (Node)
+        if: steps.node.outputs.found == 'true'
+        working-directory: prototype
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          # only run the script if it exists, so a prototype without tests
+          # still reports honestly instead of failing for the wrong reason
+          # --if-present exits 0 when there is no test script, so check for it
+          # explicitly rather than parsing 'npm run' output.
+          if node -e "process.exit(require('./package.json').scripts?.test?0:1)"; then
+            npm test
+          else
+            echo "::warning::prototype/package.json has no test script — add one before Sprint 2"
+          fi
+
+      # --- Python prototypes -----------------------------------------------
+      - name: Detect Python project
+        id: py
+        run: |
+          if [ -f prototype/requirements.txt ] || [ -f prototype/pyproject.toml ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"; else echo "found=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.py.outputs.found == 'true'
+        with:
+          python-version: "3.12"
+      - name: Install and test (Python)
+        if: steps.py.outputs.found == 'true'
+        working-directory: prototype
+        run: |
+          python -m pip install --upgrade pip
+          [ -f requirements.txt ] && pip install -r requirements.txt || true
+          [ -f pyproject.toml ] && pip install -e . || true
+          pip install pytest
+          # Ask pytest, do not guess with a glob: exit code 5 means "no tests
+          # collected", anything else non-zero is a real failure. A glob-based
+          # check silently skipped the tests and reported success.
+          set +e; python -m pytest -q; rc=$?; set -e
+          if [ "$rc" -eq 5 ]; then
+            echo "::warning::no Python tests found in prototype/ — add one before Sprint 2"
+          elif [ "$rc" -ne 0 ]; then
+            exit "$rc"
+          fi
+
+      - name: Nothing to build
+        if: steps.node.outputs.found == 'false' && steps.py.outputs.found == 'false'
+        run: echo "::notice::prototype/ has no Node or Python project yet (expected before Sep 27)."
+
+  pr-discipline:
+    name: PR links an issue and discloses AI use
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # The rules live in a script so that you can run them before you open
+      # the pull request, and so that they read the body the way a reviewer
+      # does: a closing keyword inside a code block or a quote is not a link,
+      # and an "AI use" heading with nothing under it is not a disclosure.
+      - name: Check PR body
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        # The changed files go to the script too: a pull request that changes
+        # the gate itself (workflows, harness scripts, agent instructions) or
+        # removes a test must say so in a "Gate change" section.
+        run: |
+          CHANGED_FILES="$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate --jq '.[] | "\(.status)\t\(.filename)"')"
+          export CHANGED_FILES
+          python3 .github/scripts/check_pr_body.py
