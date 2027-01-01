@@ -83,6 +83,10 @@ the kind of property a diagram makes obvious and prose hides.*
 | Password hashing | SHA-256 + salt · bcrypt · argon2id | argon2id in 491, salted HMAC in v0 | v0 proves the flow; the real KDF is a 491 story so we do not ship a weak one by accident |
 | Credential store | in-memory dict · SQLite · Postgres | dict for v0 | the risky question is the flow, not persistence (see §1 dashed line) |
 
+Every row includes the simplest option that could work. Where it is not the
+choice, the "Why" column names the fact that rules it out; where no fact
+does, it is the choice (checklist D5).
+
 ## 6. What is NOT designed yet
 
 Password reset, SSO, 2FA, and permissions are out of scope per the

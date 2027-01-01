@@ -211,7 +211,8 @@ measured〉 [story:#〈n〉](https://github.com/OWNER/REPO/issues/〈n〉)
 alternatives you considered, and the reasoning that decided between them.
 Think of this as the argument, not the manual: a reader should finish this
 section understanding *what* you will do and *why that* rather than the
-alternatives.〉
+alternatives. Name the **simplest** approach that could work; if you did not
+choose it, give the fact that rules it out.〉
 
 > **Keep the details out of this section.** Tooling, platforms, frameworks,
 > DBMS choices, environment setup, diagrams, and the work breakdown all belong
